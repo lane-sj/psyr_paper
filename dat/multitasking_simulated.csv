@@ -1,0 +1,541 @@
+id,group,session,condition,rt
+1,Task-specific,Pre,Single,546.551176
+1,Task-specific,Pre,Multitask,669.271545
+1,Task-specific,Post,Single,557.349684
+1,Task-specific,Post,Multitask,780.649853
+1,Task-specific,Follow-up,Single,562.466788
+1,Task-specific,Follow-up,Multitask,633.934517
+2,Task-specific,Pre,Single,570.523403
+2,Task-specific,Pre,Multitask,842.724277
+2,Task-specific,Post,Single,562.132126
+2,Task-specific,Post,Multitask,751.790898
+2,Task-specific,Follow-up,Single,552.765413
+2,Task-specific,Follow-up,Multitask,774.119873
+3,Task-specific,Pre,Single,486.490859
+3,Task-specific,Pre,Multitask,707.257397
+3,Task-specific,Post,Single,494.138800
+3,Task-specific,Post,Multitask,598.983344
+3,Task-specific,Follow-up,Single,497.084508
+3,Task-specific,Follow-up,Multitask,662.891341
+4,Task-specific,Pre,Single,427.517997
+4,Task-specific,Pre,Multitask,589.008185
+4,Task-specific,Post,Single,478.195909
+4,Task-specific,Post,Multitask,439.841995
+4,Task-specific,Follow-up,Single,440.780496
+4,Task-specific,Follow-up,Multitask,579.157547
+5,Task-specific,Pre,Single,542.402929
+5,Task-specific,Pre,Multitask,700.789304
+5,Task-specific,Post,Single,487.763536
+5,Task-specific,Post,Multitask,798.528925
+5,Task-specific,Follow-up,Single,522.588983
+5,Task-specific,Follow-up,Multitask,634.561810
+6,Task-specific,Pre,Single,542.605884
+6,Task-specific,Pre,Multitask,722.724962
+6,Task-specific,Post,Single,479.438558
+6,Task-specific,Post,Multitask,657.688838
+6,Task-specific,Follow-up,Single,532.175478
+6,Task-specific,Follow-up,Multitask,692.106751
+7,Task-specific,Pre,Single,508.551558
+7,Task-specific,Pre,Multitask,738.104727
+7,Task-specific,Post,Single,528.038424
+7,Task-specific,Post,Multitask,722.314355
+7,Task-specific,Follow-up,Single,503.328870
+7,Task-specific,Follow-up,Multitask,573.770208
+8,Task-specific,Pre,Single,521.099247
+8,Task-specific,Pre,Multitask,710.771011
+8,Task-specific,Post,Single,489.362633
+8,Task-specific,Post,Multitask,577.809037
+8,Task-specific,Follow-up,Single,499.267283
+8,Task-specific,Follow-up,Multitask,558.507172
+9,Task-specific,Pre,Single,486.734204
+9,Task-specific,Pre,Multitask,748.318246
+9,Task-specific,Post,Single,498.998158
+9,Task-specific,Post,Multitask,723.849335
+9,Task-specific,Follow-up,Single,485.838352
+9,Task-specific,Follow-up,Multitask,673.977230
+10,Task-specific,Pre,Single,500.419999
+10,Task-specific,Pre,Multitask,663.912871
+10,Task-specific,Post,Single,469.902799
+10,Task-specific,Post,Multitask,732.885098
+10,Task-specific,Follow-up,Single,462.603629
+10,Task-specific,Follow-up,Multitask,579.316025
+11,Task-specific,Pre,Single,467.672590
+11,Task-specific,Pre,Multitask,661.834059
+11,Task-specific,Post,Single,410.453772
+11,Task-specific,Post,Multitask,460.348833
+11,Task-specific,Follow-up,Single,402.975259
+11,Task-specific,Follow-up,Multitask,485.466295
+12,Task-specific,Pre,Single,527.860794
+12,Task-specific,Pre,Multitask,729.902822
+12,Task-specific,Post,Single,515.849159
+12,Task-specific,Post,Multitask,640.090374
+12,Task-specific,Follow-up,Single,500.390451
+12,Task-specific,Follow-up,Multitask,655.884343
+13,Task-specific,Pre,Single,457.552159
+13,Task-specific,Pre,Multitask,658.294439
+13,Task-specific,Post,Single,418.922325
+13,Task-specific,Post,Multitask,525.377275
+13,Task-specific,Follow-up,Single,430.874293
+13,Task-specific,Follow-up,Multitask,471.452474
+14,Task-specific,Pre,Single,551.552496
+14,Task-specific,Pre,Multitask,884.132296
+14,Task-specific,Post,Single,583.719185
+14,Task-specific,Post,Multitask,732.043395
+14,Task-specific,Follow-up,Single,537.375776
+14,Task-specific,Follow-up,Multitask,574.331806
+15,Task-specific,Pre,Single,586.488117
+15,Task-specific,Pre,Multitask,792.292503
+15,Task-specific,Post,Single,577.791372
+15,Task-specific,Post,Multitask,764.666182
+15,Task-specific,Follow-up,Single,605.719914
+15,Task-specific,Follow-up,Multitask,931.471873
+16,Task-specific,Pre,Single,444.091237
+16,Task-specific,Pre,Multitask,759.818020
+16,Task-specific,Post,Single,405.468837
+16,Task-specific,Post,Multitask,576.832436
+16,Task-specific,Follow-up,Single,420.838301
+16,Task-specific,Follow-up,Multitask,611.807378
+17,Task-specific,Pre,Single,486.690502
+17,Task-specific,Pre,Multitask,579.906874
+17,Task-specific,Post,Single,449.855420
+17,Task-specific,Post,Multitask,773.356165
+17,Task-specific,Follow-up,Single,416.673025
+17,Task-specific,Follow-up,Multitask,572.671545
+18,Task-specific,Pre,Single,442.631223
+18,Task-specific,Pre,Multitask,648.638693
+18,Task-specific,Post,Single,349.700525
+18,Task-specific,Post,Multitask,536.902423
+18,Task-specific,Follow-up,Single,400.127678
+18,Task-specific,Follow-up,Multitask,468.597803
+19,Task-specific,Pre,Single,524.524314
+19,Task-specific,Pre,Multitask,817.238839
+19,Task-specific,Post,Single,487.644903
+19,Task-specific,Post,Multitask,613.606840
+19,Task-specific,Follow-up,Single,524.088315
+19,Task-specific,Follow-up,Multitask,709.919297
+20,Task-specific,Pre,Single,447.953058
+20,Task-specific,Pre,Multitask,804.980895
+20,Task-specific,Post,Single,416.188168
+20,Task-specific,Post,Multitask,678.306374
+20,Task-specific,Follow-up,Single,437.688085
+20,Task-specific,Follow-up,Multitask,786.105243
+21,Task-specific,Pre,Single,528.192293
+21,Task-specific,Pre,Multitask,695.692382
+21,Task-specific,Post,Single,487.903374
+21,Task-specific,Post,Multitask,704.236510
+21,Task-specific,Follow-up,Single,468.675396
+21,Task-specific,Follow-up,Multitask,573.931437
+22,Task-specific,Pre,Single,502.074293
+22,Task-specific,Pre,Multitask,627.278434
+22,Task-specific,Post,Single,511.133112
+22,Task-specific,Post,Multitask,647.931956
+22,Task-specific,Follow-up,Single,463.177385
+22,Task-specific,Follow-up,Multitask,506.255351
+23,Task-specific,Pre,Single,474.351281
+23,Task-specific,Pre,Multitask,770.949678
+23,Task-specific,Post,Single,436.151779
+23,Task-specific,Post,Multitask,651.353477
+23,Task-specific,Follow-up,Single,411.601132
+23,Task-specific,Follow-up,Multitask,564.461914
+24,Task-specific,Pre,Single,570.574741
+24,Task-specific,Pre,Multitask,911.391449
+24,Task-specific,Post,Single,553.499467
+24,Task-specific,Post,Multitask,795.139945
+24,Task-specific,Follow-up,Single,470.781278
+24,Task-specific,Follow-up,Multitask,657.053299
+25,Task-specific,Pre,Single,405.822622
+25,Task-specific,Pre,Multitask,515.817260
+25,Task-specific,Post,Single,395.065202
+25,Task-specific,Post,Multitask,372.062164
+25,Task-specific,Follow-up,Single,385.844099
+25,Task-specific,Follow-up,Multitask,515.756832
+26,Task-specific,Pre,Single,549.558588
+26,Task-specific,Pre,Multitask,692.102572
+26,Task-specific,Post,Single,550.333918
+26,Task-specific,Post,Multitask,621.252153
+26,Task-specific,Follow-up,Single,510.569092
+26,Task-specific,Follow-up,Multitask,581.754655
+27,Task-specific,Pre,Single,458.635667
+27,Task-specific,Pre,Multitask,685.373289
+27,Task-specific,Post,Single,454.272518
+27,Task-specific,Post,Multitask,615.219231
+27,Task-specific,Follow-up,Single,425.527897
+27,Task-specific,Follow-up,Multitask,709.308507
+28,Task-specific,Pre,Single,542.538080
+28,Task-specific,Pre,Multitask,764.666170
+28,Task-specific,Post,Single,509.583216
+28,Task-specific,Post,Multitask,711.979230
+28,Task-specific,Follow-up,Single,511.463503
+28,Task-specific,Follow-up,Multitask,687.271908
+29,Task-specific,Pre,Single,515.522217
+29,Task-specific,Pre,Multitask,723.809473
+29,Task-specific,Post,Single,507.842796
+29,Task-specific,Post,Multitask,642.353772
+29,Task-specific,Follow-up,Single,510.116975
+29,Task-specific,Follow-up,Multitask,579.912048
+30,Task-specific,Pre,Single,521.594023
+30,Task-specific,Pre,Multitask,742.840186
+30,Task-specific,Post,Single,514.202565
+30,Task-specific,Post,Multitask,641.590104
+30,Task-specific,Follow-up,Single,485.863087
+30,Task-specific,Follow-up,Multitask,608.509175
+31,Similar-task,Pre,Single,499.660900
+31,Similar-task,Pre,Multitask,798.376503
+31,Similar-task,Post,Single,436.932744
+31,Similar-task,Post,Multitask,742.242861
+31,Similar-task,Follow-up,Single,415.859923
+31,Similar-task,Follow-up,Multitask,802.383895
+32,Similar-task,Pre,Single,485.556557
+32,Similar-task,Pre,Multitask,716.855770
+32,Similar-task,Post,Single,487.452476
+32,Similar-task,Post,Multitask,719.431151
+32,Similar-task,Follow-up,Single,485.340443
+32,Similar-task,Follow-up,Multitask,721.702014
+33,Similar-task,Pre,Single,549.034642
+33,Similar-task,Pre,Multitask,526.995704
+33,Similar-task,Post,Single,496.890438
+33,Similar-task,Post,Multitask,466.631809
+33,Similar-task,Follow-up,Single,506.137625
+33,Similar-task,Follow-up,Multitask,534.478710
+34,Similar-task,Pre,Single,536.773349
+34,Similar-task,Pre,Multitask,765.152940
+34,Similar-task,Post,Single,534.330064
+34,Similar-task,Post,Multitask,772.276972
+34,Similar-task,Follow-up,Single,520.711153
+34,Similar-task,Follow-up,Multitask,763.046396
+35,Similar-task,Pre,Single,490.212461
+35,Similar-task,Pre,Multitask,795.125921
+35,Similar-task,Post,Single,454.127745
+35,Similar-task,Post,Multitask,640.399776
+35,Similar-task,Follow-up,Single,456.030535
+35,Similar-task,Follow-up,Multitask,695.781735
+36,Similar-task,Pre,Single,536.550244
+36,Similar-task,Pre,Multitask,859.275750
+36,Similar-task,Post,Single,521.863141
+36,Similar-task,Post,Multitask,654.011125
+36,Similar-task,Follow-up,Single,525.093151
+36,Similar-task,Follow-up,Multitask,727.521816
+37,Similar-task,Pre,Single,590.260809
+37,Similar-task,Pre,Multitask,810.283820
+37,Similar-task,Post,Single,510.163647
+37,Similar-task,Post,Multitask,654.760179
+37,Similar-task,Follow-up,Single,543.473945
+37,Similar-task,Follow-up,Multitask,721.769670
+38,Similar-task,Pre,Single,472.078480
+38,Similar-task,Pre,Multitask,674.135863
+38,Similar-task,Post,Single,451.302702
+38,Similar-task,Post,Multitask,599.060807
+38,Similar-task,Follow-up,Single,480.182442
+38,Similar-task,Follow-up,Multitask,748.411401
+39,Similar-task,Pre,Single,547.528150
+39,Similar-task,Pre,Multitask,633.813876
+39,Similar-task,Post,Single,499.442384
+39,Similar-task,Post,Multitask,602.367954
+39,Similar-task,Follow-up,Single,503.416803
+39,Similar-task,Follow-up,Multitask,605.031909
+40,Similar-task,Pre,Single,525.521094
+40,Similar-task,Pre,Multitask,871.140545
+40,Similar-task,Post,Single,535.427403
+40,Similar-task,Post,Multitask,739.521676
+40,Similar-task,Follow-up,Single,487.101434
+40,Similar-task,Follow-up,Multitask,693.050557
+41,Similar-task,Pre,Single,394.135008
+41,Similar-task,Pre,Multitask,602.381992
+41,Similar-task,Post,Single,369.382215
+41,Similar-task,Post,Multitask,516.812077
+41,Similar-task,Follow-up,Single,346.892568
+41,Similar-task,Follow-up,Multitask,440.158545
+42,Similar-task,Pre,Single,578.497428
+42,Similar-task,Pre,Multitask,750.922867
+42,Similar-task,Post,Single,517.745483
+42,Similar-task,Post,Multitask,700.195412
+42,Similar-task,Follow-up,Single,551.623534
+42,Similar-task,Follow-up,Multitask,781.575352
+43,Similar-task,Pre,Single,449.895828
+43,Similar-task,Pre,Multitask,750.824584
+43,Similar-task,Post,Single,408.791856
+43,Similar-task,Post,Multitask,742.868281
+43,Similar-task,Follow-up,Single,412.966307
+43,Similar-task,Follow-up,Multitask,610.002991
+44,Similar-task,Pre,Single,510.172742
+44,Similar-task,Pre,Multitask,764.145573
+44,Similar-task,Post,Single,509.398633
+44,Similar-task,Post,Multitask,669.840264
+44,Similar-task,Follow-up,Single,499.751226
+44,Similar-task,Follow-up,Multitask,679.224203
+45,Similar-task,Pre,Single,508.501519
+45,Similar-task,Pre,Multitask,720.893772
+45,Similar-task,Post,Single,490.260378
+45,Similar-task,Post,Multitask,650.137256
+45,Similar-task,Follow-up,Single,490.945648
+45,Similar-task,Follow-up,Multitask,627.437511
+46,Similar-task,Pre,Single,487.702494
+46,Similar-task,Pre,Multitask,614.461706
+46,Similar-task,Post,Single,475.683115
+46,Similar-task,Post,Multitask,554.538790
+46,Similar-task,Follow-up,Single,507.042218
+46,Similar-task,Follow-up,Multitask,753.972873
+47,Similar-task,Pre,Single,542.601441
+47,Similar-task,Pre,Multitask,855.007092
+47,Similar-task,Post,Single,483.861778
+47,Similar-task,Post,Multitask,766.410872
+47,Similar-task,Follow-up,Single,511.916165
+47,Similar-task,Follow-up,Multitask,886.888117
+48,Similar-task,Pre,Single,536.708563
+48,Similar-task,Pre,Multitask,675.658014
+48,Similar-task,Post,Single,568.761824
+48,Similar-task,Post,Multitask,848.075458
+48,Similar-task,Follow-up,Single,536.385397
+48,Similar-task,Follow-up,Multitask,878.002687
+49,Similar-task,Pre,Single,575.878757
+49,Similar-task,Pre,Multitask,771.657618
+49,Similar-task,Post,Single,600.945835
+49,Similar-task,Post,Multitask,766.711597
+49,Similar-task,Follow-up,Single,560.038466
+49,Similar-task,Follow-up,Multitask,684.522376
+50,Similar-task,Pre,Single,535.204484
+50,Similar-task,Pre,Multitask,838.178592
+50,Similar-task,Post,Single,463.068941
+50,Similar-task,Post,Multitask,608.394792
+50,Similar-task,Follow-up,Single,487.389103
+50,Similar-task,Follow-up,Multitask,711.956949
+51,Similar-task,Pre,Single,558.729875
+51,Similar-task,Pre,Multitask,836.345750
+51,Similar-task,Post,Single,501.180911
+51,Similar-task,Post,Multitask,801.708304
+51,Similar-task,Follow-up,Single,499.419490
+51,Similar-task,Follow-up,Multitask,729.946897
+52,Similar-task,Pre,Single,486.648689
+52,Similar-task,Pre,Multitask,582.900253
+52,Similar-task,Post,Single,447.242061
+52,Similar-task,Post,Multitask,456.885293
+52,Similar-task,Follow-up,Single,517.441904
+52,Similar-task,Follow-up,Multitask,595.690401
+53,Similar-task,Pre,Single,561.006720
+53,Similar-task,Pre,Multitask,651.667634
+53,Similar-task,Post,Single,532.830436
+53,Similar-task,Post,Multitask,658.434499
+53,Similar-task,Follow-up,Single,541.889011
+53,Similar-task,Follow-up,Multitask,742.616775
+54,Similar-task,Pre,Single,494.579446
+54,Similar-task,Pre,Multitask,880.443776
+54,Similar-task,Post,Single,455.489166
+54,Similar-task,Post,Multitask,768.371539
+54,Similar-task,Follow-up,Single,472.899670
+54,Similar-task,Follow-up,Multitask,733.514769
+55,Similar-task,Pre,Single,438.156299
+55,Similar-task,Pre,Multitask,638.511484
+55,Similar-task,Post,Single,428.976324
+55,Similar-task,Post,Multitask,601.062281
+55,Similar-task,Follow-up,Single,432.850479
+55,Similar-task,Follow-up,Multitask,589.352305
+56,Similar-task,Pre,Single,573.011028
+56,Similar-task,Pre,Multitask,717.557739
+56,Similar-task,Post,Single,539.092976
+56,Similar-task,Post,Multitask,783.059267
+56,Similar-task,Follow-up,Single,543.538905
+56,Similar-task,Follow-up,Multitask,640.100342
+57,Similar-task,Pre,Single,565.731000
+57,Similar-task,Pre,Multitask,666.694316
+57,Similar-task,Post,Single,550.211017
+57,Similar-task,Post,Multitask,455.451991
+57,Similar-task,Follow-up,Single,560.092363
+57,Similar-task,Follow-up,Multitask,587.701786
+58,Similar-task,Pre,Single,557.929110
+58,Similar-task,Pre,Multitask,694.801521
+58,Similar-task,Post,Single,538.554571
+58,Similar-task,Post,Multitask,720.947827
+58,Similar-task,Follow-up,Single,500.482285
+58,Similar-task,Follow-up,Multitask,704.605479
+59,Similar-task,Pre,Single,469.638683
+59,Similar-task,Pre,Multitask,801.412282
+59,Similar-task,Post,Single,443.400010
+59,Similar-task,Post,Multitask,738.636210
+59,Similar-task,Follow-up,Single,418.731816
+59,Similar-task,Follow-up,Multitask,695.536232
+60,Similar-task,Pre,Single,577.885489
+60,Similar-task,Pre,Multitask,669.140810
+60,Similar-task,Post,Single,496.379888
+60,Similar-task,Post,Multitask,599.893155
+60,Similar-task,Follow-up,Single,483.967319
+60,Similar-task,Follow-up,Multitask,609.268208
+61,Active control,Pre,Single,458.869401
+61,Active control,Pre,Multitask,809.055602
+61,Active control,Post,Single,447.831449
+61,Active control,Post,Multitask,781.814562
+61,Active control,Follow-up,Single,453.078218
+61,Active control,Follow-up,Multitask,746.746067
+62,Active control,Pre,Single,496.860629
+62,Active control,Pre,Multitask,683.600418
+62,Active control,Post,Single,451.625442
+62,Active control,Post,Multitask,643.908532
+62,Active control,Follow-up,Single,500.897802
+62,Active control,Follow-up,Multitask,782.306158
+63,Active control,Pre,Single,509.675539
+63,Active control,Pre,Multitask,649.238378
+63,Active control,Post,Single,485.685401
+63,Active control,Post,Multitask,557.801479
+63,Active control,Follow-up,Single,518.636760
+63,Active control,Follow-up,Multitask,585.820768
+64,Active control,Pre,Single,554.959566
+64,Active control,Pre,Multitask,966.613935
+64,Active control,Post,Single,507.807785
+64,Active control,Post,Multitask,804.861263
+64,Active control,Follow-up,Single,501.225444
+64,Active control,Follow-up,Multitask,863.209333
+65,Active control,Pre,Single,509.417680
+65,Active control,Pre,Multitask,674.632291
+65,Active control,Post,Single,460.607476
+65,Active control,Post,Multitask,568.791630
+65,Active control,Follow-up,Single,480.668863
+65,Active control,Follow-up,Multitask,637.742057
+66,Active control,Pre,Single,586.434174
+66,Active control,Pre,Multitask,914.098832
+66,Active control,Post,Single,556.147222
+66,Active control,Post,Multitask,794.487666
+66,Active control,Follow-up,Single,541.254227
+66,Active control,Follow-up,Multitask,803.099123
+67,Active control,Pre,Single,541.225454
+67,Active control,Pre,Multitask,764.545548
+67,Active control,Post,Single,467.727883
+67,Active control,Post,Multitask,602.283154
+67,Active control,Follow-up,Single,452.665669
+67,Active control,Follow-up,Multitask,592.912993
+68,Active control,Pre,Single,568.977239
+68,Active control,Pre,Multitask,703.950159
+68,Active control,Post,Single,586.985293
+68,Active control,Post,Multitask,726.441829
+68,Active control,Follow-up,Single,541.924535
+68,Active control,Follow-up,Multitask,643.447177
+69,Active control,Pre,Single,606.975215
+69,Active control,Pre,Multitask,880.190059
+69,Active control,Post,Single,579.181281
+69,Active control,Post,Multitask,779.730686
+69,Active control,Follow-up,Single,582.035612
+69,Active control,Follow-up,Multitask,751.397117
+70,Active control,Pre,Single,554.099369
+70,Active control,Pre,Multitask,908.080384
+70,Active control,Post,Single,595.768576
+70,Active control,Post,Multitask,854.541767
+70,Active control,Follow-up,Single,588.753461
+70,Active control,Follow-up,Multitask,1010.755743
+71,Active control,Pre,Single,560.712358
+71,Active control,Pre,Multitask,803.523911
+71,Active control,Post,Single,487.982746
+71,Active control,Post,Multitask,672.907933
+71,Active control,Follow-up,Single,491.262093
+71,Active control,Follow-up,Multitask,612.122132
+72,Active control,Pre,Single,515.022469
+72,Active control,Pre,Multitask,650.029144
+72,Active control,Post,Single,492.071543
+72,Active control,Post,Multitask,674.199121
+72,Active control,Follow-up,Single,504.916313
+72,Active control,Follow-up,Multitask,627.965593
+73,Active control,Pre,Single,494.019842
+73,Active control,Pre,Multitask,840.455737
+73,Active control,Post,Single,467.495931
+73,Active control,Post,Multitask,940.693502
+73,Active control,Follow-up,Single,449.145214
+73,Active control,Follow-up,Multitask,821.263504
+74,Active control,Pre,Single,472.610887
+74,Active control,Pre,Multitask,647.073639
+74,Active control,Post,Single,500.947865
+74,Active control,Post,Multitask,640.637506
+74,Active control,Follow-up,Single,495.271303
+74,Active control,Follow-up,Multitask,605.842718
+75,Active control,Pre,Single,508.403455
+75,Active control,Pre,Multitask,715.231710
+75,Active control,Post,Single,467.335867
+75,Active control,Post,Multitask,608.386687
+75,Active control,Follow-up,Single,434.879924
+75,Active control,Follow-up,Multitask,692.187483
+76,Active control,Pre,Single,554.018866
+76,Active control,Pre,Multitask,824.824245
+76,Active control,Post,Single,560.377448
+76,Active control,Post,Multitask,836.184747
+76,Active control,Follow-up,Single,493.849324
+76,Active control,Follow-up,Multitask,914.402015
+77,Active control,Pre,Single,500.923848
+77,Active control,Pre,Multitask,682.838340
+77,Active control,Post,Single,477.296445
+77,Active control,Post,Multitask,631.552117
+77,Active control,Follow-up,Single,456.202696
+77,Active control,Follow-up,Multitask,544.911384
+78,Active control,Pre,Single,471.119992
+78,Active control,Pre,Multitask,630.022554
+78,Active control,Post,Single,406.900783
+78,Active control,Post,Multitask,527.682732
+78,Active control,Follow-up,Single,417.601521
+78,Active control,Follow-up,Multitask,663.246594
+79,Active control,Pre,Single,524.795600
+79,Active control,Pre,Multitask,689.991128
+79,Active control,Post,Single,498.990389
+79,Active control,Post,Multitask,707.681296
+79,Active control,Follow-up,Single,513.281361
+79,Active control,Follow-up,Multitask,721.368733
+80,Active control,Pre,Single,489.110713
+80,Active control,Pre,Multitask,793.973203
+80,Active control,Post,Single,462.617273
+80,Active control,Post,Multitask,631.592681
+80,Active control,Follow-up,Single,513.001029
+80,Active control,Follow-up,Multitask,676.900897
+81,Active control,Pre,Single,545.524367
+81,Active control,Pre,Multitask,649.221014
+81,Active control,Post,Single,501.358817
+81,Active control,Post,Multitask,678.519640
+81,Active control,Follow-up,Single,515.287889
+81,Active control,Follow-up,Multitask,674.482311
+82,Active control,Pre,Single,492.822657
+82,Active control,Pre,Multitask,651.936017
+82,Active control,Post,Single,476.375366
+82,Active control,Post,Multitask,517.360300
+82,Active control,Follow-up,Single,509.760256
+82,Active control,Follow-up,Multitask,695.284314
+83,Active control,Pre,Single,439.347739
+83,Active control,Pre,Multitask,663.937016
+83,Active control,Post,Single,470.334488
+83,Active control,Post,Multitask,771.470236
+83,Active control,Follow-up,Single,431.896542
+83,Active control,Follow-up,Multitask,684.428194
+84,Active control,Pre,Single,471.613479
+84,Active control,Pre,Multitask,886.679503
+84,Active control,Post,Single,462.802646
+84,Active control,Post,Multitask,786.256003
+84,Active control,Follow-up,Single,463.694012
+84,Active control,Follow-up,Multitask,801.272567
+85,Active control,Pre,Single,441.933244
+85,Active control,Pre,Multitask,774.351424
+85,Active control,Post,Single,419.493112
+85,Active control,Post,Multitask,662.297301
+85,Active control,Follow-up,Single,427.225088
+85,Active control,Follow-up,Multitask,788.401319
+86,Active control,Pre,Single,541.120956
+86,Active control,Pre,Multitask,710.846635
+86,Active control,Post,Single,543.989937
+86,Active control,Post,Multitask,680.628562
+86,Active control,Follow-up,Single,526.128855
+86,Active control,Follow-up,Multitask,682.918502
+87,Active control,Pre,Single,574.051831
+87,Active control,Pre,Multitask,872.652199
+87,Active control,Post,Single,559.078881
+87,Active control,Post,Multitask,889.844478
+87,Active control,Follow-up,Single,536.334533
+87,Active control,Follow-up,Multitask,786.192053
+88,Active control,Pre,Single,534.675640
+88,Active control,Pre,Multitask,833.105171
+88,Active control,Post,Single,513.008164
+88,Active control,Post,Multitask,833.979622
+88,Active control,Follow-up,Single,597.070656
+88,Active control,Follow-up,Multitask,862.461866
+89,Active control,Pre,Single,638.369643
+89,Active control,Pre,Multitask,752.922381
+89,Active control,Post,Single,610.039450
+89,Active control,Post,Multitask,792.367246
+89,Active control,Follow-up,Single,622.143896
+89,Active control,Follow-up,Multitask,797.194343
+90,Active control,Pre,Single,481.119400
+90,Active control,Pre,Multitask,740.695654
+90,Active control,Post,Single,497.434415
+90,Active control,Post,Multitask,745.281364
+90,Active control,Follow-up,Single,474.864067
+90,Active control,Follow-up,Multitask,628.801335
