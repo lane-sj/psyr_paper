@@ -3,6 +3,10 @@ title: "README"
 output: html_document
 ---
 
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
 Repo to house notebook related to "Simultaneous Confidence Intervals for Coherent Hypothesis Testing in
 Between–Within Factorial Designs: A Tutorial Using the R Package PsyR"
 
