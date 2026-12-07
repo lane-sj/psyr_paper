@@ -6,7 +6,7 @@ output: html_notebook
 
 ### Subheading
 
-Text
+Text here
 
 ```{r, packages, message = FALSE, warning = FALSE}
 library(afex)
@@ -61,7 +61,7 @@ aov_out <- afex::aov_ez(
 ```{r, row_means}
 # Get row means
 emms_btwn <- emmeans::emmeans(
-  object = mod,
+  object = aov_out,
   specs = "Group"
 )
 emms_btwn
@@ -71,7 +71,7 @@ emms_btwn
 ```{r, col_means}
 # Get col means
 emms_wthn <- emmeans::emmeans(
-  object = mod,
+  object = aov_out,
   specs = "Session"
 )
 emms_wthn
@@ -82,33 +82,45 @@ emms_wthn
 # Estimate the nine Group by Session cell means and retain
 # their fitted covariance matrix.
 cell_means <- emmeans::emmeans(
-  object = mod,
+  object = aov_out,
   specs = c("Group", "Session")
 )
 cell_means
 ```
 
-```{r, conts}
+
+```{r, btwn_conts}
 # Group contrasts, entered in mean-difference scaling.
 btwn_conts <- list(
-  "TS - Control" = c(-1, 0, 1),
-  "TS - ST~Control" = c(-.5, -.5, 1),
-  "ST - Control" = c(0, -1, 1)
+  "TS - ST" = c(0, -1, 1),
+  "Practice - Control" = c(-1, .5, .5)
 )
+```
 
+```{r, wthn_conts}
 # Session contrasts, also in mean-difference scaling.
 wthn_conts <- list(
-  "Pre-practice - Any" = c(1, -.5, -.5)
+  "Pre-practice - Post-practice" = c(1, -1, 0),
+  "Pre-practice - Follow-up" = c(1, 0, -1)
+)
+```
+
+```{r, sfx_vector}
+# Simple Effects Coefficient Vectors
+sfx_pointers <- list(
+  "Post*" = c(0, 1, 0),
+  "FU*" = c(0, 0, 1)
 )
 ```
 
 ```{r, btwn_out}
+# emmeans crosses the two group mfx contrasts with the two session
+# mfx contrasts, producing all four interaction contrasts.
 btwn_out <- emmeans::contrast(
   object = emms_btwn,
   method = btwn_conts
 )
 ```
-
 
 ```{r, wthn_out}
 wthn_out <- emmeans::contrast(
@@ -117,7 +129,6 @@ wthn_out <- emmeans::contrast(
 )
 ```
 
-
 ```{r, int_out}
 int_out <- emmeans::contrast(
   object = cell_means,
@@ -125,15 +136,28 @@ int_out <- emmeans::contrast(
 )
 ```
 
-```{r, scis}
-all_fx <- list(btwn_out, wthn_out, int_out)
 
-ph_sci <- PsyR::psyci(
+```{r, sfx_out}
+# emmeans crosses the two group mfx contrasts with the two simple
+# effects coefficient vectors, producing two simple effects contrasts.
+sfx_out <- emmeans::contrast(
+  object = cell_means,
+  interaction = list(btwn_conts, sfx_pointers)
+)
+```
+
+```{r, scis}
+all_fx <- list(btwn_out, wthn_out, int_out, sfx_out)
+alphas = 2*.05
+family_group <- rep("planned", length(all_fx))
+
+# Pool the baseline and product contrasts into one protected family.
+planned_sci <- PsyR::psyci(
   model = mod,
   contrast_tables = all_fx,
-  method = "ph"
+  method = "bf",
+  alpha = alphas,
+  family_group = family_group
 )
-
-ph_sci
 ```
 
