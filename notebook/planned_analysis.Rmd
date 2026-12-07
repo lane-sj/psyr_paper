@@ -153,7 +153,7 @@ family_group <- rep("planned", length(all_fx))
 
 # Pool the baseline and product contrasts into one protected family.
 planned_sci <- PsyR::psyci(
-  model = mod,
+  model = aov_out,
   contrast_tables = all_fx,
   method = "bf",
   alpha = alphas,
