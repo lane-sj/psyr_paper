@@ -1,5 +1,5 @@
 ---
-title: "planned_analysis"
+title: "Planned Analysis using PsyR"
 output:
   html_notebook:
     toc: true
@@ -50,6 +50,8 @@ costs <- costs |>
       levels = c("Pre", "Post", "Follow-up")
     ),
   )
+
+head(costs, 5)
 ```
 
 ```{r aov_out, message = FALSE}
@@ -160,11 +162,11 @@ sfx_out
 ```
 
 ```{r scis}
+# Pool the user-defined and product contrasts into one protected family.
 all_fx <- list(btwn_out, wthn_out, int_out, sfx_out)
 alphas = 2*.05
 family_group <- rep("planned", length(all_fx))
 
-# Pool the baseline and product contrasts into one protected family.
 planned_sci <- PsyR::psyci(
   model = aov_out,
   contrast_tables = all_fx,
@@ -172,6 +174,7 @@ planned_sci <- PsyR::psyci(
   alpha = alphas,
   family_group = family_group
 )
+
 planned_sci
 ```
 

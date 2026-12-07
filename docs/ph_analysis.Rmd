@@ -1,5 +1,5 @@
 ---
-title: "ph_analysis"
+title: "Post-Hoc Analysis using PsyR"
 output:
   html_notebook:
     toc: true
@@ -8,7 +8,7 @@ output:
     code_folding: show
 ---
 
-## Heading
+## Post-Hoc Analysis 
 
 ### Subheading
 
@@ -51,6 +51,8 @@ costs <- costs |>
       levels = c("Pre", "Post", "Follow-up")
     ),
   )
+
+head(costs, 5)
 ```
 
 ```{r, aov_out, message = FALSE}
@@ -147,5 +149,6 @@ ph_sci <- PsyR::psyci(
   contrast_tables = all_fx,
   method = "ph"
 )
+
 ph_sci
 ```
