@@ -1,0 +1,26 @@
+name: "PsyR-Tutorial"
+output_dir: "docs"
+navbar:
+  title: "PsyR Tutorial"
+  type: default
+  left:
+    - text: "Home"
+      href: index.html
+    - text: "About"
+      href: about.html
+    - text: "Projects"
+      menu:
+        - text: "Project 1"
+          href: project1.html
+        - text: "---------"
+        - text: "External Link"
+          href: https://example.com
+  right:
+    - icon: "../logo.png"
+      href: https://github.com/lane-sj
+output:
+  html_document:
+    theme: flatly
+    highlight: textmate
+    toc: true
+    toc_float: true
