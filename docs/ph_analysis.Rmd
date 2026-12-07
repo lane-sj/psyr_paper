@@ -1,14 +1,20 @@
 ---
-title: "planned_analysis"
-output: html_notebook
+title: "ph_analysis"
+output:
+  html_notebook:
+    toc: true
+    toc_float: true
+    theme: flatly
+    code_folding: show
 ---
+
 ## Heading
 
 ### Subheading
 
-Text here
+Text
 
-```{r, packages, message = FALSE, warning = FALSE}
+```{r packages, message = FALSE, warning = FALSE}
 library(afex)
 library(emmeans)
 library(PsyR)
@@ -22,14 +28,14 @@ flextable::set_flextable_defaults(
 )
 ```
 
-```{r, load_dat, message = FALSE}
+```{r load_dat, message = FALSE}
 costs <- read_csv(
   "../dat/costs.csv",
   na = c("", "NA")
 )
 ```
 
-```{r, tidy_dat, message = FALSE}
+```{r tidy_dat, message = FALSE}
 costs <- costs |>
   mutate(
     Group = factor(
@@ -56,9 +62,10 @@ aov_out <- afex::aov_ez(
   within = "Session",
   anova_table = list(correction = "none", es = "none")
 )
+aov_out
 ```
 
-```{r, row_means}
+```{r row_means}
 # Get row means
 emms_btwn <- emmeans::emmeans(
   object = aov_out,
@@ -68,7 +75,7 @@ emms_btwn
 ```
 
 
-```{r, col_means}
+```{r col_means}
 # Get col means
 emms_wthn <- emmeans::emmeans(
   object = aov_out,
@@ -78,7 +85,7 @@ emms_wthn
 ```
 
 
-```{r, cell_means}
+```{r cell_means}
 # Estimate the nine Group by Session cell means and retain
 # their fitted covariance matrix.
 cell_means <- emmeans::emmeans(
@@ -88,34 +95,21 @@ cell_means <- emmeans::emmeans(
 cell_means
 ```
 
-
-```{r, btwn_conts}
+```{r conts}
 # Group contrasts, entered in mean-difference scaling.
 btwn_conts <- list(
-  "TS - ST" = c(0, -1, 1),
-  "Practice - Control" = c(-1, .5, .5)
+  "TS - Control" = c(-1, 0, 1),
+  "TS - ST~Control" = c(-.5, -.5, 1),
+  "ST - Control" = c(0, -1, 1)
 )
-```
 
-```{r, wthn_conts}
 # Session contrasts, also in mean-difference scaling.
 wthn_conts <- list(
-  "Pre-practice - Post-practice" = c(1, -1, 0),
-  "Pre-practice - Follow-up" = c(1, 0, -1)
+  "Pre-practice - Any" = c(1, -.5, -.5)
 )
 ```
 
-```{r, sfx_vector}
-# Simple Effects Coefficient Vectors
-sfx_pointers <- list(
-  "Post*" = c(0, 1, 0),
-  "FU*" = c(0, 0, 1)
-)
-```
-
-```{r, btwn_out}
-# emmeans crosses the two group mfx contrasts with the two session
-# mfx contrasts, producing all four interaction contrasts.
+```{r btwn_out}
 btwn_out <- emmeans::contrast(
   object = emms_btwn,
   method = btwn_conts
@@ -123,7 +117,8 @@ btwn_out <- emmeans::contrast(
 btwn_out
 ```
 
-```{r, wthn_out}
+
+```{r wthn_out}
 wthn_out <- emmeans::contrast(
   object = emms_wthn,
   method = wthn_conts
@@ -131,7 +126,8 @@ wthn_out <- emmeans::contrast(
 wthn_out
 ```
 
-```{r, int_out}
+
+```{r int_out}
 int_out <- emmeans::contrast(
   object = cell_means,
   interaction = list(btwn_conts, wthn_conts)
@@ -139,30 +135,13 @@ int_out <- emmeans::contrast(
 int_out
 ```
 
+```{r scis}
+all_fx <- list(btwn_out, wthn_out, int_out)
 
-```{r, sfx_out}
-# emmeans crosses the two group mfx contrasts with the two simple
-# effects coefficient vectors, producing two simple effects contrasts.
-sfx_out <- emmeans::contrast(
-  object = cell_means,
-  interaction = list(btwn_conts, sfx_pointers)
-)
-sfx_out
-```
-
-```{r, scis}
-all_fx <- list(btwn_out, wthn_out, int_out, sfx_out)
-alphas = 2*.05
-family_group <- rep("planned", length(all_fx))
-
-# Pool the baseline and product contrasts into one protected family.
-planned_sci <- PsyR::psyci(
+ph_sci <- PsyR::psyci(
   model = aov_out,
   contrast_tables = all_fx,
-  method = "bf",
-  alpha = alphas,
-  family_group = family_group
+  method = "ph"
 )
-planned_sci
+ph_sci
 ```
-
