@@ -5,7 +5,7 @@
 
 library(afex)
 library(emmeans)
-library(PsyR)
+devtools::load_all()
 library(tidyverse)
 
 setwd("C:/Users/Sadie/PsyR/psyr_paper/dat")
@@ -98,3 +98,34 @@ ph_sci <- PsyR::psyci(
   contrast_tables = all_fx,
   method = "ph"
 )
+
+
+flex_out <- ph_sci |>
+  unclass() |>
+  bind_rows() |>
+  rename(
+    Group = Group_custom,
+    Session = Session_custom
+  ) |>
+  mutate(
+    Group = coalesce(contrast, Group),
+    Session = coalesce(contrast, Session)
+  ) |>
+  select(Group, Session, estimate:SE, F_value, F_crit, p_adj, lower, upper)
+flex_out[1, 2] <- NA
+flex_out[2, 2] <- NA
+flex_out[3, 1] <- NA
+flex_out[4, 1] <- NA
+
+flextable::flextable(flex_out)
+
+flex_out <- flex_out |>
+  slice()
+
+my_table <- flex_out |>
+  flextable() |>
+  width(j = 1:2, width = 3, unit = "cm") |>
+  fontsize(j = 1:9, size = 10) |>
+  bold(i = c(, ))
+
+save_as_image(my_table, path = "psyr_fig3.png", expand = 10, res = 200)

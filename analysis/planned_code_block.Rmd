@@ -3,8 +3,6 @@ title: "planned_code_block"
 output: html_document
 ---
 
-
-
 ``` {r}
 ################################################################################
 #######       planned analysis code blocks for PsyR tutorial paper        ######
@@ -156,21 +154,14 @@ flex_out[2, 2] <- NA
 flex_out[3, 1] <- NA
 flex_out[4, 1] <- NA
 
-flextable:::knit_to_latex(my_table, bookdown = FALSE, quarto = FALSE) |>
-  writeLines('psy_table.tex')
-
-
-suppressMessages(library(flextable))
-flextable(airquality[1:5, ])
+flex_out <- flex_out |> 
+  slice(1:6, 11, 12)
 
 my_table <- flex_out |>  
   flextable() |> 
   width(j = 1:2, width = 3, unit = "cm") |> 
   fontsize(j = 1:9, size = 10) |> 
-  bold(i = c(3, 12))
+  bold(i = c(3, 8)) 
 
-temp <- tempfile(fileext = ".Rmd")
-writeLines(my_table, temp)
-rmarkdown::render(temp, output_format = "latex_document", output_file = "psyrtable.tex", output_dir = getwd())
-unlink(temp)
+save_as_image(my_table, path = "psyr_fig2.png", expand = 10, res = 200)
 ```
