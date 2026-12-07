@@ -1,0 +1,143 @@
+---
+title: "ph_analysis"
+output: html_notebook
+---
+
+## Heading
+
+### Subheading
+
+Text here
+
+```{r, packages, message = FALSE, warning = FALSE}
+library(afex)
+library(emmeans)
+library(PsyR)
+library(tidyverse)
+```
+```{r, flextable_settings, echo = FALSE}
+flextable::set_flextable_defaults(
+  theme_fun = "theme_apa",
+  table_align = "center",
+  digits = 4
+)
+```
+
+```{r, load_dat, message = FALSE}
+costs <- read_csv(
+  "../dat/costs.csv",
+  na = c("", "NA")
+)
+```
+
+```{r, tidy_dat, message = FALSE}
+costs <- costs |>
+  mutate(
+    Group = factor(
+      Group,
+      levels = c("Active control", "Similar-task", "Task-specific")
+    ),
+    Session = factor(
+      Session,
+      levels = c("Pre", "Post", "Follow-up")
+    ),
+  )
+```
+
+```{r, aov_out, message = FALSE}
+# Use the multivariate representation for emmeans follow-up contrasts.
+afex::afex_options(emmeans_model = "multivariate")
+
+# Fit the complete Group by Session mixed-design ANOVA.
+aov_out <- afex::aov_ez(
+  id = "id",
+  dv = "cost",
+  data = costs,
+  between = "Group",
+  within = "Session",
+  anova_table = list(correction = "none", es = "none")
+)
+aov_out
+```
+
+```{r, row_means}
+# Get row means
+emms_btwn <- emmeans::emmeans(
+  object = aov_out,
+  specs = "Group"
+)
+emms_btwn
+```
+
+
+```{r, col_means}
+# Get col means
+emms_wthn <- emmeans::emmeans(
+  object = aov_out,
+  specs = "Session"
+)
+emms_wthn
+```
+
+
+```{r, cell_means}
+# Estimate the nine Group by Session cell means and retain
+# their fitted covariance matrix.
+cell_means <- emmeans::emmeans(
+  object = aov_out,
+  specs = c("Group", "Session")
+)
+cell_means
+```
+
+```{r, conts}
+# Group contrasts, entered in mean-difference scaling.
+btwn_conts <- list(
+  "TS - Control" = c(-1, 0, 1),
+  "TS - ST~Control" = c(-.5, -.5, 1),
+  "ST - Control" = c(0, -1, 1)
+)
+
+# Session contrasts, also in mean-difference scaling.
+wthn_conts <- list(
+  "Pre-practice - Any" = c(1, -.5, -.5)
+)
+```
+
+```{r, btwn_out}
+btwn_out <- emmeans::contrast(
+  object = emms_btwn,
+  method = btwn_conts
+)
+btwn_out
+```
+
+
+```{r, wthn_out}
+wthn_out <- emmeans::contrast(
+  object = emms_wthn,
+  method = wthn_conts
+)
+wthn_out
+```
+
+
+```{r, int_out}
+int_out <- emmeans::contrast(
+  object = cell_means,
+  interaction = list(btwn_conts, wthn_conts)
+)
+int_out
+```
+
+```{r, scis}
+all_fx <- list(btwn_out, wthn_out, int_out)
+
+ph_sci <- PsyR::psyci(
+  model = aov_out,
+  contrast_tables = all_fx,
+  method = "ph"
+)
+
+ph_sci
+```
