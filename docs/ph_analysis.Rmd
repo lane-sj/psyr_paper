@@ -8,8 +8,6 @@ output:
     code_folding: show
 ---
 
-## Post-Hoc Analysis 
-
 ### Subheading
 
 Text
