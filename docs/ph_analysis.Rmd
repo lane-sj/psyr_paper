@@ -14,7 +14,7 @@ output:
 
 Text
 
-[Home](psyr_paper)
+[Home]()
 
 [Planned Analysis](planned_analysis.nb.html)
 

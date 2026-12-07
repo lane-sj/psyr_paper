@@ -13,7 +13,7 @@ output:
 
 Text
 
-[Home](psyr_paper)
+[Home]()
 
 [PH Analysis](ph_analysis.nb.html)
 
