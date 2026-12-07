@@ -11,7 +11,11 @@ output:
 
 ### Subheading
 
-Text here
+Text
+
+[Home](README.md)
+
+[PH Analysis](ph_analysis.nb.html)
 
 ```{r packages, message = FALSE, warning = FALSE}
 library(afex)

@@ -2904,6 +2904,8 @@ border-radius: 0px;
 <div id="subheading" class="section level3">
 <h3>Subheading</h3>
 <p>Text</p>
+<p><a href="README.md">Home</a></p>
+<p><a href="planned_analysis.nb.html">Planned Analysis</a></p>
 <!-- rnb-text-end -->
 <!-- rnb-chunk-begin -->
 <!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHViR2xpY21GeWVTaGhabVY0S1Z4dWJHbGljbUZ5ZVNobGJXMWxZVzV6S1Z4dWJHbGljbUZ5ZVNoUWMzbFNLVnh1YkdsaWNtRnllU2gwYVdSNWRtVnljMlVwWEc1Z1lHQWlmUT09IC0tPlxuXG5gYGByXG5saWJyYXJ5KGFmZXgpXG5saWJyYXJ5KGVtbWVhbnMpXG5saWJyYXJ5KFBzeVIpXG5saWJyYXJ5KHRpZHl2ZXJzZSlcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= -->
@@ -2922,40 +2924,111 @@ library(tidyverse)</code></pre>
 <!-- rnb-text-begin -->
 <!-- rnb-text-end -->
 <!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZMjl6ZEhNZ1BDMGdjbVZoWkY5amMzWW9YRzRnSUZ3aUxpNHZaR0YwTDJOdmMzUnpMbU56ZGx3aUxGeHVJQ0J1WVNBOUlHTW9YQ0pjSWl3Z1hDSk9RVndpS1Z4dUtWeHVZR0JnSW4wPSAtLT5cblxuYGBgclxuY29zdHMgPC0gcmVhZF9jc3YoXG4gIFwiLi4vZGF0L2Nvc3RzLmNzdlwiLFxuICBuYSA9IGMoXCJcIiwgXCJOQVwiKVxuKVxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuY29zdHMgPC0gcmVhZF9jc3YoXG4gIFwiLi4vZGF0L2Nvc3RzLmNzdlwiLFxuICBuYSA9IGMoXCJcIiwgXCJOQVwiKVxuKVxuYGBgIn0= -->
-<pre class="r"><code>costs &lt;- read_csv(
-  &quot;../dat/costs.csv&quot;,
-  na = c(&quot;&quot;, &quot;NA&quot;)
-)</code></pre>
-<!-- rnb-source-end -->
+<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZMjl6ZEhNZ1BDMGdjbVZoWkY5amMzWW9YRzRnSUZ3aUxpNHZaR0YwTDJOdmMzUnpMbU56ZGx3aUxGeHVJQ0J1WVNBOUlHTW9YQ0pjSWl3Z1hDSk9RVndpS1Z4dUtWeHVZR0JnSW4wPSAtLT5cblxuYGBgclxuY29zdHMgPC0gcmVhZF9jc3YoXG4gIFxcLi4vZGF0L2Nvc3RzLmNzdlxcLFxuICBuYSA9IGMoXFxcXCwgXFxOQVxcKVxuKVxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== -->
+<pre><code>
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuY29zdHMgPC0gcmVhZF9jc3YoXG4gIFwiLi4vZGF0L2Nvc3RzLmNzdlwiLFxuICBuYSA9IGMoXCJcIiwgXCJOQVwiKVxuKVxuYGBgIn0= --&gt;
+
+```r
+costs &lt;- read_csv(
+  \../dat/costs.csv\,
+  na = c(\\, \NA\)
+)
+```
+
+&lt;!-- rnb-source-end --&gt;</code></pre>
 <!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZMjl6ZEhNZ1BDMGdZMjl6ZEhNZ2ZENWNiaUFnYlhWMFlYUmxLRnh1SUNBZ0lFZHliM1Z3SUQwZ1ptRmpkRzl5S0Z4dUlDQWdJQ0FnUjNKdmRYQXNYRzRnSUNBZ0lDQnNaWFpsYkhNZ1BTQmpLRndpUVdOMGFYWmxJR052Ym5SeWIyeGNJaXdnWENKVGFXMXBiR0Z5TFhSaGMydGNJaXdnWENKVVlYTnJMWE53WldOcFptbGpYQ0lwWEc0Z0lDQWdLU3hjYmlBZ0lDQlRaWE56YVc5dUlEMGdabUZqZEc5eUtGeHVJQ0FnSUNBZ1UyVnpjMmx2Yml4Y2JpQWdJQ0FnSUd4bGRtVnNjeUE5SUdNb1hDSlFjbVZjSWl3Z1hDSlFiM04wWENJc0lGd2lSbTlzYkc5M0xYVndYQ0lwWEc0Z0lDQWdLU3hjYmlBZ0tWeHVZR0JnSW4wPSAtLT5cblxuYGBgclxuY29zdHMgPC0gY29zdHMgfD5cbiAgbXV0YXRlKFxuICAgIEdyb3VwID0gZmFjdG9yKFxuICAgICAgR3JvdXAsXG4gICAgICBsZXZlbHMgPSBjKFwiQWN0aXZlIGNvbnRyb2xcIiwgXCJTaW1pbGFyLXRhc2tcIiwgXCJUYXNrLXNwZWNpZmljXCIpXG4gICAgKSxcbiAgICBTZXNzaW9uID0gZmFjdG9yKFxuICAgICAgU2Vzc2lvbixcbiAgICAgIGxldmVscyA9IGMoXCJQcmVcIiwgXCJQb3N0XCIsIFwiRm9sbG93LXVwXCIpXG4gICAgKSxcbiAgKVxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== -->
+<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dVkyOXpkSE1nUEMwZ2NtVmhaRjlqYzNZb1hHNGdJRnhjTGk0dlpHRjBMMk52YzNSekxtTnpkbHhjTEZ4dUlDQnVZU0E5SUdNb1hGeGNYQ3dnWEZ4T1FWeGNLVnh1S1Z4dVlHQmdYRzVnWUdBaWZRPT0gLS0+XG5cbmBgYHJcbmBgYHJcbmNvc3RzIDwtIHJlYWRfY3N2KFxuICBcXC4uL2RhdC9jb3N0cy5jc3ZcXCxcbiAgbmEgPSBjKFxcXFwsIFxcTkFcXClcbilcbmBgYFxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== -->
+<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuY29zdHMgPC0gcmVhZF9jc3YoXG4gIFxcLi4vZGF0L2Nvc3RzLmNzdlxcLFxuICBuYSA9IGMoXFxcXCwgXFxOQVxcKVxuKVxuYGBgXG5gYGAifQ== -->
+<pre class="r"><code>```r
+costs &lt;- read_csv(
+  \../dat/costs.csv\,
+  na = c(\\, \NA\)
+)</code></pre>
+<pre><code>
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZMjl6ZEhNZ1BDMGdZMjl6ZEhNZ2ZENWNiaUFnYlhWMFlYUmxLRnh1SUNBZ0lFZHliM1Z3SUQwZ1ptRmpkRzl5S0Z4dUlDQWdJQ0FnUjNKdmRYQXNYRzRnSUNBZ0lDQnNaWFpsYkhNZ1BTQmpLRndpUVdOMGFYWmxJR052Ym5SeWIyeGNJaXdnWENKVGFXMXBiR0Z5TFhSaGMydGNJaXdnWENKVVlYTnJMWE53WldOcFptbGpYQ0lwWEc0Z0lDQWdLU3hjYmlBZ0lDQlRaWE56YVc5dUlEMGdabUZqZEc5eUtGeHVJQ0FnSUNBZ1UyVnpjMmx2Yml4Y2JpQWdJQ0FnSUd4bGRtVnNjeUE5SUdNb1hDSlFjbVZjSWl3Z1hDSlFiM04wWENJc0lGd2lSbTlzYkc5M0xYVndYQ0lwWEc0Z0lDQWdLU3hjYmlBZ0tWeHVZR0JnSW4wPSAtLT5cblxuYGBgclxuY29zdHMgPC0gY29zdHMgfD5cbiAgbXV0YXRlKFxuICAgIEdyb3VwID0gZmFjdG9yKFxuICAgICAgR3JvdXAsXG4gICAgICBsZXZlbHMgPSBjKFxcQWN0aXZlIGNvbnRyb2xcXCwgXFxTaW1pbGFyLXRhc2tcXCwgXFxUYXNrLXNwZWNpZmljXFwpXG4gICAgKSxcbiAgICBTZXNzaW9uID0gZmFjdG9yKFxuICAgICAgU2Vzc2lvbixcbiAgICAgIGxldmVscyA9IGMoXFxQcmVcXCwgXFxQb3N0XFwsIFxcRm9sbG93LXVwXFwpXG4gICAgKSxcbiAgKVxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== --&gt;
+</code></pre>
 <!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuY29zdHMgPC0gY29zdHMgfD5cbiAgbXV0YXRlKFxuICAgIEdyb3VwID0gZmFjdG9yKFxuICAgICAgR3JvdXAsXG4gICAgICBsZXZlbHMgPSBjKFwiQWN0aXZlIGNvbnRyb2xcIiwgXCJTaW1pbGFyLXRhc2tcIiwgXCJUYXNrLXNwZWNpZmljXCIpXG4gICAgKSxcbiAgICBTZXNzaW9uID0gZmFjdG9yKFxuICAgICAgU2Vzc2lvbixcbiAgICAgIGxldmVscyA9IGMoXCJQcmVcIiwgXCJQb3N0XCIsIFwiRm9sbG93LXVwXCIpXG4gICAgKSxcbiAgKVxuYGBgIn0= -->
 <pre class="r"><code>costs &lt;- costs |&gt;
   mutate(
     Group = factor(
       Group,
-      levels = c(&quot;Active control&quot;, &quot;Similar-task&quot;, &quot;Task-specific&quot;)
+      levels = c(\Active control\, \Similar-task\, \Task-specific\)
     ),
     Session = factor(
       Session,
-      levels = c(&quot;Pre&quot;, &quot;Post&quot;, &quot;Follow-up&quot;)
+      levels = c(\Pre\, \Post\, \Follow-up\)
     ),
   )</code></pre>
 <!-- rnb-source-end -->
-<!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVJeUJWYzJVZ2RHaGxJRzExYkhScGRtRnlhV0YwWlNCeVpYQnlaWE5sYm5SaGRHbHZiaUJtYjNJZ1pXMXRaV0Z1Y3lCbWIyeHNiM2N0ZFhBZ1kyOXVkSEpoYzNSekxseHVZV1psZURvNllXWmxlRjl2Y0hScGIyNXpLR1Z0YldWaGJuTmZiVzlrWld3Z1BTQmNJbTExYkhScGRtRnlhV0YwWlZ3aUtWeHVYRzRqSUVacGRDQjBhR1VnWTI5dGNHeGxkR1VnUjNKdmRYQWdZbmtnVTJWemMybHZiaUJ0YVhobFpDMWtaWE5wWjI0Z1FVNVBWa0V1WEc1aGIzWmZiM1YwSUR3dElHRm1aWGc2T21GdmRsOWxlaWhjYmlBZ2FXUWdQU0JjSW1sa1hDSXNYRzRnSUdSMklEMGdYQ0pqYjNOMFhDSXNYRzRnSUdSaGRHRWdQU0JqYjNOMGN5eGNiaUFnWW1WMGQyVmxiaUE5SUZ3aVIzSnZkWEJjSWl4Y2JpQWdkMmwwYUdsdUlEMGdYQ0pUWlhOemFXOXVYQ0lzWEc0Z0lHRnViM1poWDNSaFlteGxJRDBnYkdsemRDaGpiM0p5WldOMGFXOXVJRDBnWENKdWIyNWxYQ0lzSUdWeklEMGdYQ0p1YjI1bFhDSXBYRzRwWEc1aGIzWmZiM1YwWEc1Z1lHQWlmUT09IC0tPlxuXG5gYGByXG4jIFVzZSB0aGUgbXVsdGl2YXJpYXRlIHJlcHJlc2VudGF0aW9uIGZvciBlbW1lYW5zIGZvbGxvdy11cCBjb250cmFzdHMuXG5hZmV4OjphZmV4X29wdGlvbnMoZW1tZWFuc19tb2RlbCA9IFwibXVsdGl2YXJpYXRlXCIpXG5cbiMgRml0IHRoZSBjb21wbGV0ZSBHcm91cCBieSBTZXNzaW9uIG1peGVkLWRlc2lnbiBBTk9WQS5cbmFvdl9vdXQgPC0gYWZleDo6YW92X2V6KFxuICBpZCA9IFwiaWRcIixcbiAgZHYgPSBcImNvc3RcIixcbiAgZGF0YSA9IGNvc3RzLFxuICBiZXR3ZWVuID0gXCJHcm91cFwiLFxuICB3aXRoaW4gPSBcIlNlc3Npb25cIixcbiAgYW5vdmFfdGFibGUgPSBsaXN0KGNvcnJlY3Rpb24gPSBcIm5vbmVcIiwgZXMgPSBcIm5vbmVcIilcbilcbmFvdl9vdXRcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= -->
-<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuIyBVc2UgdGhlIG11bHRpdmFyaWF0ZSByZXByZXNlbnRhdGlvbiBmb3IgZW1tZWFucyBmb2xsb3ctdXAgY29udHJhc3RzLlxuYWZleDo6YWZleF9vcHRpb25zKGVtbWVhbnNfbW9kZWwgPSBcIm11bHRpdmFyaWF0ZVwiKVxuXG4jIEZpdCB0aGUgY29tcGxldGUgR3JvdXAgYnkgU2Vzc2lvbiBtaXhlZC1kZXNpZ24gQU5PVkEuXG5hb3Zfb3V0IDwtIGFmZXg6OmFvdl9leihcbiAgaWQgPSBcImlkXCIsXG4gIGR2ID0gXCJjb3N0XCIsXG4gIGRhdGEgPSBjb3N0cyxcbiAgYmV0d2VlbiA9IFwiR3JvdXBcIixcbiAgd2l0aGluID0gXCJTZXNzaW9uXCIsXG4gIGFub3ZhX3RhYmxlID0gbGlzdChjb3JyZWN0aW9uID0gXCJub25lXCIsIGVzID0gXCJub25lXCIpXG4pXG5hb3Zfb3V0XG5gYGAifQ== -->
-<pre class="r"><code># Use the multivariate representation for emmeans follow-up contrasts.
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dVkyOXpkSE1nUEMwZ1kyOXpkSE1nZkQ1Y2JpQWdiWFYwWVhSbEtGeHVJQ0FnSUVkeWIzVndJRDBnWm1GamRHOXlLRnh1SUNBZ0lDQWdSM0p2ZFhBc1hHNGdJQ0FnSUNCc1pYWmxiSE1nUFNCaktGeGNRV04wYVhabElHTnZiblJ5YjJ4Y1hDd2dYRnhUYVcxcGJHRnlMWFJoYzJ0Y1hDd2dYRnhVWVhOckxYTndaV05wWm1salhGd3BYRzRnSUNBZ0tTeGNiaUFnSUNCVFpYTnphVzl1SUQwZ1ptRmpkRzl5S0Z4dUlDQWdJQ0FnVTJWemMybHZiaXhjYmlBZ0lDQWdJR3hsZG1Wc2N5QTlJR01vWEZ4UWNtVmNYQ3dnWEZ4UWIzTjBYRndzSUZ4Y1JtOXNiRzkzTFhWd1hGd3BYRzRnSUNBZ0tTeGNiaUFnS1Z4dVlHQmdYRzVnWUdBaWZRPT0gLS0+XG5cbmBgYHJcbmBgYHJcbmNvc3RzIDwtIGNvc3RzIHw+XG4gIG11dGF0ZShcbiAgICBHcm91cCA9IGZhY3RvcihcbiAgICAgIEdyb3VwLFxuICAgICAgbGV2ZWxzID0gYyhcXEFjdGl2ZSBjb250cm9sXFwsIFxcU2ltaWxhci10YXNrXFwsIFxcVGFzay1zcGVjaWZpY1xcKVxuICAgICksXG4gICAgU2Vzc2lvbiA9IGZhY3RvcihcbiAgICAgIFNlc3Npb24sXG4gICAgICBsZXZlbHMgPSBjKFxcUHJlXFwsIFxcUG9zdFxcLCBcXEZvbGxvdy11cFxcKVxuICAgICksXG4gIClcbmBgYFxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuY29zdHMgPC0gY29zdHMgfD5cbiAgbXV0YXRlKFxuICAgIEdyb3VwID0gZmFjdG9yKFxuICAgICAgR3JvdXAsXG4gICAgICBsZXZlbHMgPSBjKFxcQWN0aXZlIGNvbnRyb2xcXCwgXFxTaW1pbGFyLXRhc2tcXCwgXFxUYXNrLXNwZWNpZmljXFwpXG4gICAgKSxcbiAgICBTZXNzaW9uID0gZmFjdG9yKFxuICAgICAgU2Vzc2lvbixcbiAgICAgIGxldmVscyA9IGMoXFxQcmVcXCwgXFxQb3N0XFwsIFxcRm9sbG93LXVwXFwpXG4gICAgKSxcbiAgKVxuYGBgXG5gYGAifQ== --&gt;
+
+```r
+```r
+costs &lt;- costs |&gt;
+  mutate(
+    Group = factor(
+      Group,
+      levels = c(\Active control\, \Similar-task\, \Task-specific\)
+    ),
+    Session = factor(
+      Session,
+      levels = c(\Pre\, \Post\, \Follow-up\)
+    ),
+  )
+```
+```
+
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVJeUJWYzJVZ2RHaGxJRzExYkhScGRtRnlhV0YwWlNCeVpYQnlaWE5sYm5SaGRHbHZiaUJtYjNJZ1pXMXRaV0Z1Y3lCbWIyeHNiM2N0ZFhBZ1kyOXVkSEpoYzNSekxseHVZV1psZURvNllXWmxlRjl2Y0hScGIyNXpLR1Z0YldWaGJuTmZiVzlrWld3Z1BTQmNJbTExYkhScGRtRnlhV0YwWlZ3aUtWeHVYRzRqSUVacGRDQjBhR1VnWTI5dGNHeGxkR1VnUjNKdmRYQWdZbmtnVTJWemMybHZiaUJ0YVhobFpDMWtaWE5wWjI0Z1FVNVBWa0V1WEc1aGIzWmZiM1YwSUR3dElHRm1aWGc2T21GdmRsOWxlaWhjYmlBZ2FXUWdQU0JjSW1sa1hDSXNYRzRnSUdSMklEMGdYQ0pqYjNOMFhDSXNYRzRnSUdSaGRHRWdQU0JqYjNOMGN5eGNiaUFnWW1WMGQyVmxiaUE5SUZ3aVIzSnZkWEJjSWl4Y2JpQWdkMmwwYUdsdUlEMGdYQ0pUWlhOemFXOXVYQ0lzWEc0Z0lHRnViM1poWDNSaFlteGxJRDBnYkdsemRDaGpiM0p5WldOMGFXOXVJRDBnWENKdWIyNWxYQ0lzSUdWeklEMGdYQ0p1YjI1bFhDSXBYRzRwWEc1aGIzWmZiM1YwWEc1Z1lHQWlmUT09IC0tPlxuXG5gYGByXG4jIFVzZSB0aGUgbXVsdGl2YXJpYXRlIHJlcHJlc2VudGF0aW9uIGZvciBlbW1lYW5zIGZvbGxvdy11cCBjb250cmFzdHMuXG5hZmV4OjphZmV4X29wdGlvbnMoZW1tZWFuc19tb2RlbCA9IFwibXVsdGl2YXJpYXRlXCIpXG5cbiMgRml0IHRoZSBjb21wbGV0ZSBHcm91cCBieSBTZXNzaW9uIG1peGVkLWRlc2lnbiBBTk9WQS5cbmFvdl9vdXQgPC0gYWZleDo6YW92X2V6KFxuICBpZCA9IFwiaWRcIixcbiAgZHYgPSBcImNvc3RcIixcbiAgZGF0YSA9IGNvc3RzLFxuICBiZXR3ZWVuID0gXCJHcm91cFwiLFxuICB3aXRoaW4gPSBcIlNlc3Npb25cIixcbiAgYW5vdmFfdGFibGUgPSBsaXN0KGNvcnJlY3Rpb24gPSBcIm5vbmVcIiwgZXMgPSBcIm5vbmVcIilcbilcbmFvdl9vdXRcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuIyBVc2UgdGhlIG11bHRpdmFyaWF0ZSByZXByZXNlbnRhdGlvbiBmb3IgZW1tZWFucyBmb2xsb3ctdXAgY29udHJhc3RzLlxuYWZleDo6YWZleF9vcHRpb25zKGVtbWVhbnNfbW9kZWwgPSBcIm11bHRpdmFyaWF0ZVwiKVxuXG4jIEZpdCB0aGUgY29tcGxldGUgR3JvdXAgYnkgU2Vzc2lvbiBtaXhlZC1kZXNpZ24gQU5PVkEuXG5hb3Zfb3V0IDwtIGFmZXg6OmFvdl9leihcbiAgaWQgPSBcImlkXCIsXG4gIGR2ID0gXCJjb3N0XCIsXG4gIGRhdGEgPSBjb3N0cyxcbiAgYmV0d2VlbiA9IFwiR3JvdXBcIixcbiAgd2l0aGluID0gXCJTZXNzaW9uXCIsXG4gIGFub3ZhX3RhYmxlID0gbGlzdChjb3JyZWN0aW9uID0gXCJub25lXCIsIGVzID0gXCJub25lXCIpXG4pXG5hb3Zfb3V0XG5gYGAifQ== --&gt;
+
+```r
+# Use the multivariate representation for emmeans follow-up contrasts.
 afex::afex_options(emmeans_model = &quot;multivariate&quot;)
 
 # Fit the complete Group by Session mixed-design ANOVA.
@@ -2967,72 +3040,201 @@ aov_out &lt;- afex::aov_ez(
   within = &quot;Session&quot;,
   anova_table = list(correction = &quot;none&quot;, es = &quot;none&quot;)
 )
-aov_out</code></pre>
-<!-- rnb-source-end -->
-<!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVJeUJIWlhRZ2NtOTNJRzFsWVc1elhHNWxiVzF6WDJKMGQyNGdQQzBnWlcxdFpXRnVjem82WlcxdFpXRnVjeWhjYmlBZ2IySnFaV04wSUQwZ1lXOTJYMjkxZEN4Y2JpQWdjM0JsWTNNZ1BTQmNJa2R5YjNWd1hDSmNiaWxjYm1WdGJYTmZZblIzYmx4dVlHQmdJbjA9IC0tPlxuXG5gYGByXG4jIEdldCByb3cgbWVhbnNcbmVtbXNfYnR3biA8LSBlbW1lYW5zOjplbW1lYW5zKFxuICBvYmplY3QgPSBhb3Zfb3V0LFxuICBzcGVjcyA9IFwiR3JvdXBcIlxuKVxuZW1tc19idHduXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 -->
+aov_out
+```
+
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVJeUJIWlhRZ2NtOTNJRzFsWVc1elhHNWxiVzF6WDJKMGQyNGdQQzBnWlcxdFpXRnVjem82WlcxdFpXRnVjeWhjYmlBZ2IySnFaV04wSUQwZ1lXOTJYMjkxZEN4Y2JpQWdjM0JsWTNNZ1BTQmNJa2R5YjNWd1hDSmNiaWxjYm1WdGJYTmZZblIzYmx4dVlHQmdJbjA9IC0tPlxuXG5gYGByXG4jIEdldCByb3cgbWVhbnNcbmVtbXNfYnR3biA8LSBlbW1lYW5zOjplbW1lYW5zKFxuICBvYmplY3QgPSBhb3Zfb3V0LFxuICBzcGVjcyA9IFxcR3JvdXBcXFxuKVxuZW1tc19idHduXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+</code></pre>
 <!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuIyBHZXQgcm93IG1lYW5zXG5lbW1zX2J0d24gPC0gZW1tZWFuczo6ZW1tZWFucyhcbiAgb2JqZWN0ID0gYW92X291dCxcbiAgc3BlY3MgPSBcIkdyb3VwXCJcbilcbmVtbXNfYnR3blxuYGBgIn0= -->
 <pre class="r"><code># Get row means
 emms_btwn &lt;- emmeans::emmeans(
   object = aov_out,
-  specs = &quot;Group&quot;
+  specs = \Group\
 )
 emms_btwn</code></pre>
 <!-- rnb-source-end -->
-<!-- rnb-output-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiIEdyb3VwICAgICAgICAgIGVtbWVhbiBTRSBkZiBsb3dlci5DTCB1cHBlci5DTFxuIEFjdGl2ZSBjb250cm9sICAgIDIyNCAxNCA4NyAgICAgIDE5NiAgICAgIDI1MVxuIFNpbWlsYXItdGFzayAgICAgIDE5NCAxNCA4NyAgICAgIDE2NiAgICAgIDIyMlxuIFRhc2stc3BlY2lmaWMgICAgIDE3MyAxNCA4NyAgICAgIDE0NSAgICAgIDIwMVxuXG5SZXN1bHRzIGFyZSBhdmVyYWdlZCBvdmVyIHRoZSBsZXZlbHMgb2Y6IFNlc3Npb24gXG5Db25maWRlbmNlIGxldmVsIHVzZWQ6IDAuOTUgXG4ifQ== -->
-<pre><code> Group          emmean SE df lower.CL upper.CL
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dUl5QkhaWFFnY205M0lHMWxZVzV6WEc1bGJXMXpYMkowZDI0Z1BDMGdaVzF0WldGdWN6bzZaVzF0WldGdWN5aGNiaUFnYjJKcVpXTjBJRDBnWVc5MlgyOTFkQ3hjYmlBZ2MzQmxZM01nUFNCY1hFZHliM1Z3WEZ4Y2JpbGNibVZ0YlhOZlluUjNibHh1WUdCZ1hHNWdZR0FpZlE9PSAtLT5cblxuYGBgclxuYGBgclxuIyBHZXQgcm93IG1lYW5zXG5lbW1zX2J0d24gPC0gZW1tZWFuczo6ZW1tZWFucyhcbiAgb2JqZWN0ID0gYW92X291dCxcbiAgc3BlY3MgPSBcXEdyb3VwXFxcbilcbmVtbXNfYnR3blxuYGBgXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuIyBHZXQgcm93IG1lYW5zXG5lbW1zX2J0d24gPC0gZW1tZWFuczo6ZW1tZWFucyhcbiAgb2JqZWN0ID0gYW92X291dCxcbiAgc3BlY3MgPSBcXEdyb3VwXFxcbilcbmVtbXNfYnR3blxuYGBgXG5gYGAifQ== --&gt;
+
+```r
+```r
+# Get row means
+emms_btwn &lt;- emmeans::emmeans(
+  object = aov_out,
+  specs = \Group\
+)
+emms_btwn
+```
+```
+
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiIEdyb3VwICAgICAgICAgIGVtbWVhbiBTRSBkZiBsb3dlci5DTCB1cHBlci5DTFxuIEFjdGl2ZSBjb250cm9sICAgIDIyNCAxNCA4NyAgICAgIDE5NiAgICAgIDI1MVxuIFNpbWlsYXItdGFzayAgICAgIDE5NCAxNCA4NyAgICAgIDE2NiAgICAgIDIyMlxuIFRhc2stc3BlY2lmaWMgICAgIDE3MyAxNCA4NyAgICAgIDE0NSAgICAgIDIwMVxuXG5SZXN1bHRzIGFyZSBhdmVyYWdlZCBvdmVyIHRoZSBsZXZlbHMgb2Y6IFNlc3Npb24gXG5Db25maWRlbmNlIGxldmVsIHVzZWQ6IDAuOTUgXG4ifQ== --&gt;
+
+```
+ Group          emmean SE df lower.CL upper.CL
  Active control    224 14 87      196      251
  Similar-task      194 14 87      166      222
  Task-specific     173 14 87      145      201
 
 Results are averaged over the levels of: Session 
-Confidence level used: 0.95 </code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVJeUJIWlhRZ1kyOXNJRzFsWVc1elhHNWxiVzF6WDNkMGFHNGdQQzBnWlcxdFpXRnVjem82WlcxdFpXRnVjeWhjYmlBZ2IySnFaV04wSUQwZ1lXOTJYMjkxZEN4Y2JpQWdjM0JsWTNNZ1BTQmNJbE5sYzNOcGIyNWNJbHh1S1Z4dVpXMXRjMTkzZEdodVhHNWdZR0FpZlE9PSAtLT5cblxuYGBgclxuIyBHZXQgY29sIG1lYW5zXG5lbW1zX3d0aG4gPC0gZW1tZWFuczo6ZW1tZWFucyhcbiAgb2JqZWN0ID0gYW92X291dCxcbiAgc3BlY3MgPSBcIlNlc3Npb25cIlxuKVxuZW1tc193dGhuXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 -->
+Confidence level used: 0.95 
+```
+
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVJeUJIWlhRZ1kyOXNJRzFsWVc1elhHNWxiVzF6WDNkMGFHNGdQQzBnWlcxdFpXRnVjem82WlcxdFpXRnVjeWhjYmlBZ2IySnFaV04wSUQwZ1lXOTJYMjkxZEN4Y2JpQWdjM0JsWTNNZ1BTQmNJbE5sYzNOcGIyNWNJbHh1S1Z4dVpXMXRjMTkzZEdodVhHNWdZR0FpZlE9PSAtLT5cblxuYGBgclxuIyBHZXQgY29sIG1lYW5zXG5lbW1zX3d0aG4gPC0gZW1tZWFuczo6ZW1tZWFucyhcbiAgb2JqZWN0ID0gYW92X291dCxcbiAgc3BlY3MgPSBcXFNlc3Npb25cXFxuKVxuZW1tc193dGhuXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+</code></pre>
 <!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuIyBHZXQgY29sIG1lYW5zXG5lbW1zX3d0aG4gPC0gZW1tZWFuczo6ZW1tZWFucyhcbiAgb2JqZWN0ID0gYW92X291dCxcbiAgc3BlY3MgPSBcIlNlc3Npb25cIlxuKVxuZW1tc193dGhuXG5gYGAifQ== -->
 <pre class="r"><code># Get col means
 emms_wthn &lt;- emmeans::emmeans(
   object = aov_out,
-  specs = &quot;Session&quot;
+  specs = \Session\
 )
 emms_wthn</code></pre>
 <!-- rnb-source-end -->
-<!-- rnb-output-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiIFNlc3Npb24gICBlbW1lYW4gICBTRSBkZiBsb3dlci5DTCB1cHBlci5DTFxuIFByZSAgICAgICAgICAyMjEgOS4xMCA4NyAgICAgIDIwMiAgICAgIDIzOVxuIFBvc3QgICAgICAgICAxODMgOS44MSA4NyAgICAgIDE2NCAgICAgIDIwM1xuIEZvbGxvdy51cCAgICAxODcgOS41MiA4NyAgICAgIDE2OCAgICAgIDIwNlxuXG5SZXN1bHRzIGFyZSBhdmVyYWdlZCBvdmVyIHRoZSBsZXZlbHMgb2Y6IEdyb3VwIFxuQ29uZmlkZW5jZSBsZXZlbCB1c2VkOiAwLjk1IFxuIn0= -->
-<pre><code> Session   emmean   SE df lower.CL upper.CL
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dUl5QkhaWFFnWTI5c0lHMWxZVzV6WEc1bGJXMXpYM2QwYUc0Z1BDMGdaVzF0WldGdWN6bzZaVzF0WldGdWN5aGNiaUFnYjJKcVpXTjBJRDBnWVc5MlgyOTFkQ3hjYmlBZ2MzQmxZM01nUFNCY1hGTmxjM05wYjI1Y1hGeHVLVnh1WlcxdGMxOTNkR2h1WEc1Z1lHQmNibUJnWUNKOSAtLT5cblxuYGBgclxuYGBgclxuIyBHZXQgY29sIG1lYW5zXG5lbW1zX3d0aG4gPC0gZW1tZWFuczo6ZW1tZWFucyhcbiAgb2JqZWN0ID0gYW92X291dCxcbiAgc3BlY3MgPSBcXFNlc3Npb25cXFxuKVxuZW1tc193dGhuXG5gYGBcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuIyBHZXQgY29sIG1lYW5zXG5lbW1zX3d0aG4gPC0gZW1tZWFuczo6ZW1tZWFucyhcbiAgb2JqZWN0ID0gYW92X291dCxcbiAgc3BlY3MgPSBcXFNlc3Npb25cXFxuKVxuZW1tc193dGhuXG5gYGBcbmBgYCJ9 --&gt;
+
+```r
+```r
+# Get col means
+emms_wthn &lt;- emmeans::emmeans(
+  object = aov_out,
+  specs = \Session\
+)
+emms_wthn
+```
+```
+
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiIFNlc3Npb24gICBlbW1lYW4gICBTRSBkZiBsb3dlci5DTCB1cHBlci5DTFxuIFByZSAgICAgICAgICAyMjEgOS4xMCA4NyAgICAgIDIwMiAgICAgIDIzOVxuIFBvc3QgICAgICAgICAxODMgOS44MSA4NyAgICAgIDE2NCAgICAgIDIwM1xuIEZvbGxvdy51cCAgICAxODcgOS41MiA4NyAgICAgIDE2OCAgICAgIDIwNlxuXG5SZXN1bHRzIGFyZSBhdmVyYWdlZCBvdmVyIHRoZSBsZXZlbHMgb2Y6IEdyb3VwIFxuQ29uZmlkZW5jZSBsZXZlbCB1c2VkOiAwLjk1IFxuIn0= --&gt;
+
+```
+ Session   emmean   SE df lower.CL upper.CL
  Pre          221 9.10 87      202      239
  Post         183 9.81 87      164      203
  Follow.up    187 9.52 87      168      206
 
 Results are averaged over the levels of: Group 
-Confidence level used: 0.95 </code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVJeUJGYzNScGJXRjBaU0IwYUdVZ2JtbHVaU0JIY205MWNDQmllU0JUWlhOemFXOXVJR05sYkd3Z2JXVmhibk1nWVc1a0lISmxkR0ZwYmx4dUl5QjBhR1ZwY2lCbWFYUjBaV1FnWTI5MllYSnBZVzVqWlNCdFlYUnlhWGd1WEc1alpXeHNYMjFsWVc1eklEd3RJR1Z0YldWaGJuTTZPbVZ0YldWaGJuTW9YRzRnSUc5aWFtVmpkQ0E5SUdGdmRsOXZkWFFzWEc0Z0lITndaV056SUQwZ1l5aGNJa2R5YjNWd1hDSXNJRndpVTJWemMybHZibHdpS1Z4dUtWeHVZMlZzYkY5dFpXRnVjMXh1WUdCZ0luMD0gLS0+XG5cbmBgYHJcbiMgRXN0aW1hdGUgdGhlIG5pbmUgR3JvdXAgYnkgU2Vzc2lvbiBjZWxsIG1lYW5zIGFuZCByZXRhaW5cbiMgdGhlaXIgZml0dGVkIGNvdmFyaWFuY2UgbWF0cml4LlxuY2VsbF9tZWFucyA8LSBlbW1lYW5zOjplbW1lYW5zKFxuICBvYmplY3QgPSBhb3Zfb3V0LFxuICBzcGVjcyA9IGMoXCJHcm91cFwiLCBcIlNlc3Npb25cIilcbilcbmNlbGxfbWVhbnNcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= -->
+Confidence level used: 0.95 
+```
+
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVJeUJGYzNScGJXRjBaU0IwYUdVZ2JtbHVaU0JIY205MWNDQmllU0JUWlhOemFXOXVJR05sYkd3Z2JXVmhibk1nWVc1a0lISmxkR0ZwYmx4dUl5QjBhR1ZwY2lCbWFYUjBaV1FnWTI5MllYSnBZVzVqWlNCdFlYUnlhWGd1WEc1alpXeHNYMjFsWVc1eklEd3RJR1Z0YldWaGJuTTZPbVZ0YldWaGJuTW9YRzRnSUc5aWFtVmpkQ0E5SUdGdmRsOXZkWFFzWEc0Z0lITndaV056SUQwZ1l5aGNJa2R5YjNWd1hDSXNJRndpVTJWemMybHZibHdpS1Z4dUtWeHVZMlZzYkY5dFpXRnVjMXh1WUdCZ0luMD0gLS0+XG5cbmBgYHJcbiMgRXN0aW1hdGUgdGhlIG5pbmUgR3JvdXAgYnkgU2Vzc2lvbiBjZWxsIG1lYW5zIGFuZCByZXRhaW5cbiMgdGhlaXIgZml0dGVkIGNvdmFyaWFuY2UgbWF0cml4LlxuY2VsbF9tZWFucyA8LSBlbW1lYW5zOjplbW1lYW5zKFxuICBvYmplY3QgPSBhb3Zfb3V0LFxuICBzcGVjcyA9IGMoXFxHcm91cFxcLCBcXFNlc3Npb25cXClcbilcbmNlbGxfbWVhbnNcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+</code></pre>
 <!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuIyBFc3RpbWF0ZSB0aGUgbmluZSBHcm91cCBieSBTZXNzaW9uIGNlbGwgbWVhbnMgYW5kIHJldGFpblxuIyB0aGVpciBmaXR0ZWQgY292YXJpYW5jZSBtYXRyaXguXG5jZWxsX21lYW5zIDwtIGVtbWVhbnM6OmVtbWVhbnMoXG4gIG9iamVjdCA9IGFvdl9vdXQsXG4gIHNwZWNzID0gYyhcIkdyb3VwXCIsIFwiU2Vzc2lvblwiKVxuKVxuY2VsbF9tZWFuc1xuYGBgIn0= -->
 <pre class="r"><code># Estimate the nine Group by Session cell means and retain
 # their fitted covariance matrix.
 cell_means &lt;- emmeans::emmeans(
   object = aov_out,
-  specs = c(&quot;Group&quot;, &quot;Session&quot;)
+  specs = c(\Group\, \Session\)
 )
 cell_means</code></pre>
 <!-- rnb-source-end -->
-<!-- rnb-output-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiIEdyb3VwICAgICAgICAgIFNlc3Npb24gICBlbW1lYW4gICBTRSBkZiBsb3dlci5DTCB1cHBlci5DTFxuIEFjdGl2ZSBjb250cm9sIFByZSAgICAgICAgICAyMzggMTUuOCA4NyAgICAgIDIwNiAgICAgIDI2OVxuIFNpbWlsYXItdGFzayAgIFByZSAgICAgICAgICAyMTAgMTUuOCA4NyAgICAgIDE3OSAgICAgIDI0MVxuIFRhc2stc3BlY2lmaWMgIFByZSAgICAgICAgICAyMTQgMTUuOCA4NyAgICAgIDE4MyAgICAgIDI0NVxuIEFjdGl2ZSBjb250cm9sIFBvc3QgICAgICAgICAyMTEgMTcuMCA4NyAgICAgIDE3NyAgICAgIDI0NVxuIFNpbWlsYXItdGFzayAgIFBvc3QgICAgICAgICAxNzUgMTcuMCA4NyAgICAgIDE0MSAgICAgIDIwOVxuIFRhc2stc3BlY2lmaWMgIFBvc3QgICAgICAgICAxNjQgMTcuMCA4NyAgICAgIDEzMCAgICAgIDE5N1xuIEFjdGl2ZSBjb250cm9sIEZvbGxvdy51cCAgICAyMjIgMTYuNSA4NyAgICAgIDE4OSAgICAgIDI1NVxuIFNpbWlsYXItdGFzayAgIEZvbGxvdy51cCAgICAxOTcgMTYuNSA4NyAgICAgIDE2NCAgICAgIDIyOVxuIFRhc2stc3BlY2lmaWMgIEZvbGxvdy51cCAgICAxNDEgMTYuNSA4NyAgICAgIDEwOCAgICAgIDE3NFxuXG5Db25maWRlbmNlIGxldmVsIHVzZWQ6IDAuOTUgXG4ifQ== -->
-<pre><code> Group          Session   emmean   SE df lower.CL upper.CL
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dUl5QkZjM1JwYldGMFpTQjBhR1VnYm1sdVpTQkhjbTkxY0NCaWVTQlRaWE56YVc5dUlHTmxiR3dnYldWaGJuTWdZVzVrSUhKbGRHRnBibHh1SXlCMGFHVnBjaUJtYVhSMFpXUWdZMjkyWVhKcFlXNWpaU0J0WVhSeWFYZ3VYRzVqWld4c1gyMWxZVzV6SUR3dElHVnRiV1ZoYm5NNk9tVnRiV1ZoYm5Nb1hHNGdJRzlpYW1WamRDQTlJR0Z2ZGw5dmRYUXNYRzRnSUhOd1pXTnpJRDBnWXloY1hFZHliM1Z3WEZ3c0lGeGNVMlZ6YzJsdmJseGNLVnh1S1Z4dVkyVnNiRjl0WldGdWMxeHVZR0JnWEc1Z1lHQWlmUT09IC0tPlxuXG5gYGByXG5gYGByXG4jIEVzdGltYXRlIHRoZSBuaW5lIEdyb3VwIGJ5IFNlc3Npb24gY2VsbCBtZWFucyBhbmQgcmV0YWluXG4jIHRoZWlyIGZpdHRlZCBjb3ZhcmlhbmNlIG1hdHJpeC5cbmNlbGxfbWVhbnMgPC0gZW1tZWFuczo6ZW1tZWFucyhcbiAgb2JqZWN0ID0gYW92X291dCxcbiAgc3BlY3MgPSBjKFxcR3JvdXBcXCwgXFxTZXNzaW9uXFwpXG4pXG5jZWxsX21lYW5zXG5gYGBcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuIyBFc3RpbWF0ZSB0aGUgbmluZSBHcm91cCBieSBTZXNzaW9uIGNlbGwgbWVhbnMgYW5kIHJldGFpblxuIyB0aGVpciBmaXR0ZWQgY292YXJpYW5jZSBtYXRyaXguXG5jZWxsX21lYW5zIDwtIGVtbWVhbnM6OmVtbWVhbnMoXG4gIG9iamVjdCA9IGFvdl9vdXQsXG4gIHNwZWNzID0gYyhcXEdyb3VwXFwsIFxcU2Vzc2lvblxcKVxuKVxuY2VsbF9tZWFuc1xuYGBgXG5gYGAifQ== --&gt;
+
+```r
+```r
+# Estimate the nine Group by Session cell means and retain
+# their fitted covariance matrix.
+cell_means &lt;- emmeans::emmeans(
+  object = aov_out,
+  specs = c(\Group\, \Session\)
+)
+cell_means
+```
+```
+
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiIEdyb3VwICAgICAgICAgIFNlc3Npb24gICBlbW1lYW4gICBTRSBkZiBsb3dlci5DTCB1cHBlci5DTFxuIEFjdGl2ZSBjb250cm9sIFByZSAgICAgICAgICAyMzggMTUuOCA4NyAgICAgIDIwNiAgICAgIDI2OVxuIFNpbWlsYXItdGFzayAgIFByZSAgICAgICAgICAyMTAgMTUuOCA4NyAgICAgIDE3OSAgICAgIDI0MVxuIFRhc2stc3BlY2lmaWMgIFByZSAgICAgICAgICAyMTQgMTUuOCA4NyAgICAgIDE4MyAgICAgIDI0NVxuIEFjdGl2ZSBjb250cm9sIFBvc3QgICAgICAgICAyMTEgMTcuMCA4NyAgICAgIDE3NyAgICAgIDI0NVxuIFNpbWlsYXItdGFzayAgIFBvc3QgICAgICAgICAxNzUgMTcuMCA4NyAgICAgIDE0MSAgICAgIDIwOVxuIFRhc2stc3BlY2lmaWMgIFBvc3QgICAgICAgICAxNjQgMTcuMCA4NyAgICAgIDEzMCAgICAgIDE5N1xuIEFjdGl2ZSBjb250cm9sIEZvbGxvdy51cCAgICAyMjIgMTYuNSA4NyAgICAgIDE4OSAgICAgIDI1NVxuIFNpbWlsYXItdGFzayAgIEZvbGxvdy51cCAgICAxOTcgMTYuNSA4NyAgICAgIDE2NCAgICAgIDIyOVxuIFRhc2stc3BlY2lmaWMgIEZvbGxvdy51cCAgICAxNDEgMTYuNSA4NyAgICAgIDEwOCAgICAgIDE3NFxuXG5Db25maWRlbmNlIGxldmVsIHVzZWQ6IDAuOTUgXG4ifQ== --&gt;
+
+```
+ Group          Session   emmean   SE df lower.CL upper.CL
  Active control Pre          238 15.8 87      206      269
  Similar-task   Pre          210 15.8 87      179      241
  Task-specific  Pre          214 15.8 87      183      245
@@ -3043,32 +3245,87 @@ cell_means</code></pre>
  Similar-task   Follow.up    197 16.5 87      164      229
  Task-specific  Follow.up    141 16.5 87      108      174
 
-Confidence level used: 0.95 </code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVJeUJIY205MWNDQmpiMjUwY21GemRITXNJR1Z1ZEdWeVpXUWdhVzRnYldWaGJpMWthV1ptWlhKbGJtTmxJSE5qWVd4cGJtY3VYRzVpZEhkdVgyTnZiblJ6SUR3dElHeHBjM1FvWEc0Z0lGd2lWRk1nTFNCRGIyNTBjbTlzWENJZ1BTQmpLQzB4TENBd0xDQXhLU3hjYmlBZ1hDSlVVeUF0SUZOVWZrTnZiblJ5YjJ4Y0lpQTlJR01vTFM0MUxDQXRMalVzSURFcExGeHVJQ0JjSWxOVUlDMGdRMjl1ZEhKdmJGd2lJRDBnWXlnd0xDQXRNU3dnTVNsY2JpbGNibHh1SXlCVFpYTnphVzl1SUdOdmJuUnlZWE4wY3l3Z1lXeHpieUJwYmlCdFpXRnVMV1JwWm1abGNtVnVZMlVnYzJOaGJHbHVaeTVjYm5kMGFHNWZZMjl1ZEhNZ1BDMGdiR2x6ZENoY2JpQWdYQ0pRY21VdGNISmhZM1JwWTJVZ0xTQkJibmxjSWlBOUlHTW9NU3dnTFM0MUxDQXRMalVwWEc0cFhHNWdZR0FpZlE9PSAtLT5cblxuYGBgclxuIyBHcm91cCBjb250cmFzdHMsIGVudGVyZWQgaW4gbWVhbi1kaWZmZXJlbmNlIHNjYWxpbmcuXG5idHduX2NvbnRzIDwtIGxpc3QoXG4gIFwiVFMgLSBDb250cm9sXCIgPSBjKC0xLCAwLCAxKSxcbiAgXCJUUyAtIFNUfkNvbnRyb2xcIiA9IGMoLS41LCAtLjUsIDEpLFxuICBcIlNUIC0gQ29udHJvbFwiID0gYygwLCAtMSwgMSlcbilcblxuIyBTZXNzaW9uIGNvbnRyYXN0cywgYWxzbyBpbiBtZWFuLWRpZmZlcmVuY2Ugc2NhbGluZy5cbnd0aG5fY29udHMgPC0gbGlzdChcbiAgXCJQcmUtcHJhY3RpY2UgLSBBbnlcIiA9IGMoMSwgLS41LCAtLjUpXG4pXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 -->
+Confidence level used: 0.95 
+```
+
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVJeUJIY205MWNDQmpiMjUwY21GemRITXNJR1Z1ZEdWeVpXUWdhVzRnYldWaGJpMWthV1ptWlhKbGJtTmxJSE5qWVd4cGJtY3VYRzVpZEhkdVgyTnZiblJ6SUR3dElHeHBjM1FvWEc0Z0lGd2lWRk1nTFNCRGIyNTBjbTlzWENJZ1BTQmpLQzB4TENBd0xDQXhLU3hjYmlBZ1hDSlVVeUF0SUZOVWZrTnZiblJ5YjJ4Y0lpQTlJR01vTFM0MUxDQXRMalVzSURFcExGeHVJQ0JjSWxOVUlDMGdRMjl1ZEhKdmJGd2lJRDBnWXlnd0xDQXRNU3dnTVNsY2JpbGNibHh1SXlCVFpYTnphVzl1SUdOdmJuUnlZWE4wY3l3Z1lXeHpieUJwYmlCdFpXRnVMV1JwWm1abGNtVnVZMlVnYzJOaGJHbHVaeTVjYm5kMGFHNWZZMjl1ZEhNZ1BDMGdiR2x6ZENoY2JpQWdYQ0pRY21VdGNISmhZM1JwWTJVZ0xTQkJibmxjSWlBOUlHTW9NU3dnTFM0MUxDQXRMalVwWEc0cFhHNWdZR0FpZlE9PSAtLT5cblxuYGBgclxuIyBHcm91cCBjb250cmFzdHMsIGVudGVyZWQgaW4gbWVhbi1kaWZmZXJlbmNlIHNjYWxpbmcuXG5idHduX2NvbnRzIDwtIGxpc3QoXG4gIFxcVFMgLSBDb250cm9sXFwgPSBjKC0xLCAwLCAxKSxcbiAgXFxUUyAtIFNUfkNvbnRyb2xcXCA9IGMoLS41LCAtLjUsIDEpLFxuICBcXFNUIC0gQ29udHJvbFxcID0gYygwLCAtMSwgMSlcbilcblxuIyBTZXNzaW9uIGNvbnRyYXN0cywgYWxzbyBpbiBtZWFuLWRpZmZlcmVuY2Ugc2NhbGluZy5cbnd0aG5fY29udHMgPC0gbGlzdChcbiAgXFxQcmUtcHJhY3RpY2UgLSBBbnlcXCA9IGMoMSwgLS41LCAtLjUpXG4pXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+</code></pre>
 <!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuIyBHcm91cCBjb250cmFzdHMsIGVudGVyZWQgaW4gbWVhbi1kaWZmZXJlbmNlIHNjYWxpbmcuXG5idHduX2NvbnRzIDwtIGxpc3QoXG4gIFwiVFMgLSBDb250cm9sXCIgPSBjKC0xLCAwLCAxKSxcbiAgXCJUUyAtIFNUfkNvbnRyb2xcIiA9IGMoLS41LCAtLjUsIDEpLFxuICBcIlNUIC0gQ29udHJvbFwiID0gYygwLCAtMSwgMSlcbilcblxuIyBTZXNzaW9uIGNvbnRyYXN0cywgYWxzbyBpbiBtZWFuLWRpZmZlcmVuY2Ugc2NhbGluZy5cbnd0aG5fY29udHMgPC0gbGlzdChcbiAgXCJQcmUtcHJhY3RpY2UgLSBBbnlcIiA9IGMoMSwgLS41LCAtLjUpXG4pXG5gYGAifQ== -->
 <pre class="r"><code># Group contrasts, entered in mean-difference scaling.
 btwn_conts &lt;- list(
-  &quot;TS - Control&quot; = c(-1, 0, 1),
-  &quot;TS - ST~Control&quot; = c(-.5, -.5, 1),
-  &quot;ST - Control&quot; = c(0, -1, 1)
+  \TS - Control\ = c(-1, 0, 1),
+  \TS - ST~Control\ = c(-.5, -.5, 1),
+  \ST - Control\ = c(0, -1, 1)
 )
 
 # Session contrasts, also in mean-difference scaling.
 wthn_conts &lt;- list(
-  &quot;Pre-practice - Any&quot; = c(1, -.5, -.5)
+  \Pre-practice - Any\ = c(1, -.5, -.5)
 )</code></pre>
 <!-- rnb-source-end -->
-<!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZblIzYmw5dmRYUWdQQzBnWlcxdFpXRnVjem82WTI5dWRISmhjM1FvWEc0Z0lHOWlhbVZqZENBOUlHVnRiWE5mWW5SM2JpeGNiaUFnYldWMGFHOWtJRDBnWW5SM2JsOWpiMjUwYzF4dUtWeHVZblIzYmw5dmRYUmNibUJnWUNKOSAtLT5cblxuYGBgclxuYnR3bl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoXG4gIG9iamVjdCA9IGVtbXNfYnR3bixcbiAgbWV0aG9kID0gYnR3bl9jb250c1xuKVxuYnR3bl9vdXRcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= -->
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dUl5QkhjbTkxY0NCamIyNTBjbUZ6ZEhNc0lHVnVkR1Z5WldRZ2FXNGdiV1ZoYmkxa2FXWm1aWEpsYm1ObElITmpZV3hwYm1jdVhHNWlkSGR1WDJOdmJuUnpJRHd0SUd4cGMzUW9YRzRnSUZ4Y1ZGTWdMU0JEYjI1MGNtOXNYRndnUFNCaktDMHhMQ0F3TENBeEtTeGNiaUFnWEZ4VVV5QXRJRk5VZmtOdmJuUnliMnhjWENBOUlHTW9MUzQxTENBdExqVXNJREVwTEZ4dUlDQmNYRk5VSUMwZ1EyOXVkSEp2YkZ4Y0lEMGdZeWd3TENBdE1Td2dNU2xjYmlsY2JseHVJeUJUWlhOemFXOXVJR052Ym5SeVlYTjBjeXdnWVd4emJ5QnBiaUJ0WldGdUxXUnBabVpsY21WdVkyVWdjMk5oYkdsdVp5NWNibmQwYUc1ZlkyOXVkSE1nUEMwZ2JHbHpkQ2hjYmlBZ1hGeFFjbVV0Y0hKaFkzUnBZMlVnTFNCQmJubGNYQ0E5SUdNb01Td2dMUzQxTENBdExqVXBYRzRwWEc1Z1lHQmNibUJnWUNKOSAtLT5cblxuYGBgclxuYGBgclxuIyBHcm91cCBjb250cmFzdHMsIGVudGVyZWQgaW4gbWVhbi1kaWZmZXJlbmNlIHNjYWxpbmcuXG5idHduX2NvbnRzIDwtIGxpc3QoXG4gIFxcVFMgLSBDb250cm9sXFwgPSBjKC0xLCAwLCAxKSxcbiAgXFxUUyAtIFNUfkNvbnRyb2xcXCA9IGMoLS41LCAtLjUsIDEpLFxuICBcXFNUIC0gQ29udHJvbFxcID0gYygwLCAtMSwgMSlcbilcblxuIyBTZXNzaW9uIGNvbnRyYXN0cywgYWxzbyBpbiBtZWFuLWRpZmZlcmVuY2Ugc2NhbGluZy5cbnd0aG5fY29udHMgPC0gbGlzdChcbiAgXFxQcmUtcHJhY3RpY2UgLSBBbnlcXCA9IGMoMSwgLS41LCAtLjUpXG4pXG5gYGBcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuIyBHcm91cCBjb250cmFzdHMsIGVudGVyZWQgaW4gbWVhbi1kaWZmZXJlbmNlIHNjYWxpbmcuXG5idHduX2NvbnRzIDwtIGxpc3QoXG4gIFxcVFMgLSBDb250cm9sXFwgPSBjKC0xLCAwLCAxKSxcbiAgXFxUUyAtIFNUfkNvbnRyb2xcXCA9IGMoLS41LCAtLjUsIDEpLFxuICBcXFNUIC0gQ29udHJvbFxcID0gYygwLCAtMSwgMSlcbilcblxuIyBTZXNzaW9uIGNvbnRyYXN0cywgYWxzbyBpbiBtZWFuLWRpZmZlcmVuY2Ugc2NhbGluZy5cbnd0aG5fY29udHMgPC0gbGlzdChcbiAgXFxQcmUtcHJhY3RpY2UgLSBBbnlcXCA9IGMoMSwgLS41LCAtLjUpXG4pXG5gYGBcbmBgYCJ9 --&gt;
+
+```r
+```r
+# Group contrasts, entered in mean-difference scaling.
+btwn_conts &lt;- list(
+  \TS - Control\ = c(-1, 0, 1),
+  \TS - ST~Control\ = c(-.5, -.5, 1),
+  \ST - Control\ = c(0, -1, 1)
+)
+
+# Session contrasts, also in mean-difference scaling.
+wthn_conts &lt;- list(
+  \Pre-practice - Any\ = c(1, -.5, -.5)
+)
+```
+```
+
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZblIzYmw5dmRYUWdQQzBnWlcxdFpXRnVjem82WTI5dWRISmhjM1FvWEc0Z0lHOWlhbVZqZENBOUlHVnRiWE5mWW5SM2JpeGNiaUFnYldWMGFHOWtJRDBnWW5SM2JsOWpiMjUwYzF4dUtWeHVZblIzYmw5dmRYUmNibUJnWUNKOSAtLT5cblxuYGBgclxuYnR3bl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoXG4gIG9iamVjdCA9IGVtbXNfYnR3bixcbiAgbWV0aG9kID0gYnR3bl9jb250c1xuKVxuYnR3bl9vdXRcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+</code></pre>
 <!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYnR3bl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoXG4gIG9iamVjdCA9IGVtbXNfYnR3bixcbiAgbWV0aG9kID0gYnR3bl9jb250c1xuKVxuYnR3bl9vdXRcbmBgYCJ9 -->
 <pre class="r"><code>btwn_out &lt;- emmeans::contrast(
   object = emms_btwn,
@@ -3076,20 +3333,62 @@ wthn_conts &lt;- list(
 )
 btwn_out</code></pre>
 <!-- rnb-source-end -->
-<!-- rnb-output-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiIGNvbnRyYXN0ICAgICAgICBlc3RpbWF0ZSAgIFNFIGRmIHQucmF0aW8gcC52YWx1ZVxuIFRTIC0gQ29udHJvbCAgICAgICAtNTAuNiAxOS44IDg3ICAtMi41NjIgIDAuMDEyMVxuIFRTIC0gU1R+Q29udHJvbCAgICAtMzUuOCAxNy4xIDg3ICAtMi4wOTAgIDAuMDM5NlxuIFNUIC0gQ29udHJvbCAgICAgICAtMjAuOSAxOS44IDg3ICAtMS4wNTcgIDAuMjkzNVxuXG5SZXN1bHRzIGFyZSBhdmVyYWdlZCBvdmVyIHRoZSBsZXZlbHMgb2Y6IFNlc3Npb24gXG4ifQ== -->
-<pre><code> contrast        estimate   SE df t.ratio p.value
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dVluUjNibDl2ZFhRZ1BDMGdaVzF0WldGdWN6bzZZMjl1ZEhKaGMzUW9YRzRnSUc5aWFtVmpkQ0E5SUdWdGJYTmZZblIzYml4Y2JpQWdiV1YwYUc5a0lEMGdZblIzYmw5amIyNTBjMXh1S1Z4dVluUjNibDl2ZFhSY2JtQmdZRnh1WUdCZ0luMD0gLS0+XG5cbmBgYHJcbmBgYHJcbmJ0d25fb3V0IDwtIGVtbWVhbnM6OmNvbnRyYXN0KFxuICBvYmplY3QgPSBlbW1zX2J0d24sXG4gIG1ldGhvZCA9IGJ0d25fY29udHNcbilcbmJ0d25fb3V0XG5gYGBcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuYnR3bl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoXG4gIG9iamVjdCA9IGVtbXNfYnR3bixcbiAgbWV0aG9kID0gYnR3bl9jb250c1xuKVxuYnR3bl9vdXRcbmBgYFxuYGBgIn0= --&gt;
+
+```r
+```r
+btwn_out &lt;- emmeans::contrast(
+  object = emms_btwn,
+  method = btwn_conts
+)
+btwn_out
+```
+```
+
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiIGNvbnRyYXN0ICAgICAgICBlc3RpbWF0ZSAgIFNFIGRmIHQucmF0aW8gcC52YWx1ZVxuIFRTIC0gQ29udHJvbCAgICAgICAtNTAuNiAxOS44IDg3ICAtMi41NjIgIDAuMDEyMVxuIFRTIC0gU1R+Q29udHJvbCAgICAtMzUuOCAxNy4xIDg3ICAtMi4wOTAgIDAuMDM5NlxuIFNUIC0gQ29udHJvbCAgICAgICAtMjAuOSAxOS44IDg3ICAtMS4wNTcgIDAuMjkzNVxuXG5SZXN1bHRzIGFyZSBhdmVyYWdlZCBvdmVyIHRoZSBsZXZlbHMgb2Y6IFNlc3Npb24gXG4ifQ== --&gt;
+
+```
+ contrast        estimate   SE df t.ratio p.value
  TS - Control       -50.6 19.8 87  -2.562  0.0121
  TS - ST~Control    -35.8 17.1 87  -2.090  0.0396
  ST - Control       -20.9 19.8 87  -1.057  0.2935
 
-Results are averaged over the levels of: Session </code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVkM1JvYmw5dmRYUWdQQzBnWlcxdFpXRnVjem82WTI5dWRISmhjM1FvWEc0Z0lHOWlhbVZqZENBOUlHVnRiWE5mZDNSb2JpeGNiaUFnYldWMGFHOWtJRDBnZDNSb2JsOWpiMjUwYzF4dUtWeHVkM1JvYmw5dmRYUmNibUJnWUNKOSAtLT5cblxuYGBgclxud3Robl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoXG4gIG9iamVjdCA9IGVtbXNfd3RobixcbiAgbWV0aG9kID0gd3Robl9jb250c1xuKVxud3Robl9vdXRcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= -->
+Results are averaged over the levels of: Session 
+```
+
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVkM1JvYmw5dmRYUWdQQzBnWlcxdFpXRnVjem82WTI5dWRISmhjM1FvWEc0Z0lHOWlhbVZqZENBOUlHVnRiWE5mZDNSb2JpeGNiaUFnYldWMGFHOWtJRDBnZDNSb2JsOWpiMjUwYzF4dUtWeHVkM1JvYmw5dmRYUmNibUJnWUNKOSAtLT5cblxuYGBgclxud3Robl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoXG4gIG9iamVjdCA9IGVtbXNfd3RobixcbiAgbWV0aG9kID0gd3Robl9jb250c1xuKVxud3Robl9vdXRcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+</code></pre>
 <!-- rnb-source-begin eyJkYXRhIjoiYGBgclxud3Robl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoXG4gIG9iamVjdCA9IGVtbXNfd3RobixcbiAgbWV0aG9kID0gd3Robl9jb250c1xuKVxud3Robl9vdXRcbmBgYCJ9 -->
 <pre class="r"><code>wthn_out &lt;- emmeans::contrast(
   object = emms_wthn,
@@ -3097,18 +3396,60 @@ Results are averaged over the levels of: Session </code></pre>
 )
 wthn_out</code></pre>
 <!-- rnb-source-end -->
-<!-- rnb-output-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiIGNvbnRyYXN0ICAgICAgICAgICBlc3RpbWF0ZSAgIFNFIGRmIHQucmF0aW8gcC52YWx1ZVxuIFByZS1wcmFjdGljZSAtIEFueSAgICAgMzUuNyA3LjI5IDg3ICAgNC44OTIgPDAuMDAwMVxuXG5SZXN1bHRzIGFyZSBhdmVyYWdlZCBvdmVyIHRoZSBsZXZlbHMgb2Y6IEdyb3VwIFxuIn0= -->
-<pre><code> contrast           estimate   SE df t.ratio p.value
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWQzUm9ibDl2ZFhRZ1BDMGdaVzF0WldGdWN6bzZZMjl1ZEhKaGMzUW9YRzRnSUc5aWFtVmpkQ0E5SUdWdGJYTmZkM1JvYml4Y2JpQWdiV1YwYUc5a0lEMGdkM1JvYmw5amIyNTBjMXh1S1Z4dWQzUm9ibDl2ZFhSY2JtQmdZRnh1WUdCZ0luMD0gLS0+XG5cbmBgYHJcbmBgYHJcbnd0aG5fb3V0IDwtIGVtbWVhbnM6OmNvbnRyYXN0KFxuICBvYmplY3QgPSBlbW1zX3d0aG4sXG4gIG1ldGhvZCA9IHd0aG5fY29udHNcbilcbnd0aG5fb3V0XG5gYGBcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxud3Robl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoXG4gIG9iamVjdCA9IGVtbXNfd3RobixcbiAgbWV0aG9kID0gd3Robl9jb250c1xuKVxud3Robl9vdXRcbmBgYFxuYGBgIn0= --&gt;
+
+```r
+```r
+wthn_out &lt;- emmeans::contrast(
+  object = emms_wthn,
+  method = wthn_conts
+)
+wthn_out
+```
+```
+
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiIGNvbnRyYXN0ICAgICAgICAgICBlc3RpbWF0ZSAgIFNFIGRmIHQucmF0aW8gcC52YWx1ZVxuIFByZS1wcmFjdGljZSAtIEFueSAgICAgMzUuNyA3LjI5IDg3ICAgNC44OTIgPDAuMDAwMVxuXG5SZXN1bHRzIGFyZSBhdmVyYWdlZCBvdmVyIHRoZSBsZXZlbHMgb2Y6IEdyb3VwIFxuIn0= --&gt;
+
+```
+ contrast           estimate   SE df t.ratio p.value
  Pre-practice - Any     35.7 7.29 87   4.892 &lt;0.0001
 
-Results are averaged over the levels of: Group </code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVhVzUwWDI5MWRDQThMU0JsYlcxbFlXNXpPanBqYjI1MGNtRnpkQ2hjYmlBZ2IySnFaV04wSUQwZ1kyVnNiRjl0WldGdWN5eGNiaUFnYVc1MFpYSmhZM1JwYjI0Z1BTQnNhWE4wS0dKMGQyNWZZMjl1ZEhNc0lIZDBhRzVmWTI5dWRITXBYRzRwWEc1cGJuUmZiM1YwWEc1Z1lHQWlmUT09IC0tPlxuXG5gYGByXG5pbnRfb3V0IDwtIGVtbWVhbnM6OmNvbnRyYXN0KFxuICBvYmplY3QgPSBjZWxsX21lYW5zLFxuICBpbnRlcmFjdGlvbiA9IGxpc3QoYnR3bl9jb250cywgd3Robl9jb250cylcbilcbmludF9vdXRcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= -->
+Results are averaged over the levels of: Group 
+```
+
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVhVzUwWDI5MWRDQThMU0JsYlcxbFlXNXpPanBqYjI1MGNtRnpkQ2hjYmlBZ2IySnFaV04wSUQwZ1kyVnNiRjl0WldGdWN5eGNiaUFnYVc1MFpYSmhZM1JwYjI0Z1BTQnNhWE4wS0dKMGQyNWZZMjl1ZEhNc0lIZDBhRzVmWTI5dWRITXBYRzRwWEc1cGJuUmZiM1YwWEc1Z1lHQWlmUT09IC0tPlxuXG5gYGByXG5pbnRfb3V0IDwtIGVtbWVhbnM6OmNvbnRyYXN0KFxuICBvYmplY3QgPSBjZWxsX21lYW5zLFxuICBpbnRlcmFjdGlvbiA9IGxpc3QoYnR3bl9jb250cywgd3Robl9jb250cylcbilcbmludF9vdXRcbmBgYFxuXG48IS0tIHJuYi1zb3VyY2UtZW5kIC0tPlxuIn0= --&gt;
+</code></pre>
 <!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuaW50X291dCA8LSBlbW1lYW5zOjpjb250cmFzdChcbiAgb2JqZWN0ID0gY2VsbF9tZWFucyxcbiAgaW50ZXJhY3Rpb24gPSBsaXN0KGJ0d25fY29udHMsIHd0aG5fY29udHMpXG4pXG5pbnRfb3V0XG5gYGAifQ== -->
 <pre class="r"><code>int_out &lt;- emmeans::contrast(
   object = cell_means,
@@ -3116,34 +3457,90 @@ Results are averaged over the levels of: Group </code></pre>
 )
 int_out</code></pre>
 <!-- rnb-source-end -->
-<!-- rnb-output-end -->
-<!-- rnb-output-begin eyJkYXRhIjoiIEdyb3VwX2N1c3RvbSAgICBTZXNzaW9uX2N1c3RvbSAgICAgZXN0aW1hdGUgICBTRSBkZiB0LnJhdGlvIHAudmFsdWVcbiBUUyAtIENvbnRyb2wgICAgUHJlLXByYWN0aWNlIC0gQW55ICAgICA0MC42IDE3LjkgODcgICAyLjI3MiAgMC4wMjU2XG4gVFMgLSBTVH5Db250cm9sIFByZS1wcmFjdGljZSAtIEFueSAgICAgMzkuMCAxNS41IDg3ICAgMi41MjMgIDAuMDEzNVxuIFNUIC0gQ29udHJvbCAgICBQcmUtcHJhY3RpY2UgLSBBbnkgICAgIDM3LjQgMTcuOSA4NyAgIDIuMDk4ICAwLjAzODhcbiJ9 -->
-<pre><code> Group_custom    Session_custom     estimate   SE df t.ratio p.value
+<pre><code>
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dWFXNTBYMjkxZENBOExTQmxiVzFsWVc1ek9qcGpiMjUwY21GemRDaGNiaUFnYjJKcVpXTjBJRDBnWTJWc2JGOXRaV0Z1Y3l4Y2JpQWdhVzUwWlhKaFkzUnBiMjRnUFNCc2FYTjBLR0owZDI1ZlkyOXVkSE1zSUhkMGFHNWZZMjl1ZEhNcFhHNHBYRzVwYm5SZmIzVjBYRzVnWUdCY2JtQmdZQ0o5IC0tPlxuXG5gYGByXG5gYGByXG5pbnRfb3V0IDwtIGVtbWVhbnM6OmNvbnRyYXN0KFxuICBvYmplY3QgPSBjZWxsX21lYW5zLFxuICBpbnRlcmFjdGlvbiA9IGxpc3QoYnR3bl9jb250cywgd3Robl9jb250cylcbilcbmludF9vdXRcbmBgYFxuYGBgXG5cbjwhLS0gcm5iLXNvdXJjZS1lbmQgLS0+XG4ifQ== --&gt;
+
+
+&lt;!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuaW50X291dCA8LSBlbW1lYW5zOjpjb250cmFzdChcbiAgb2JqZWN0ID0gY2VsbF9tZWFucyxcbiAgaW50ZXJhY3Rpb24gPSBsaXN0KGJ0d25fY29udHMsIHd0aG5fY29udHMpXG4pXG5pbnRfb3V0XG5gYGBcbmBgYCJ9 --&gt;
+
+```r
+```r
+int_out &lt;- emmeans::contrast(
+  object = cell_means,
+  interaction = list(btwn_conts, wthn_conts)
+)
+int_out
+```
+```
+
+&lt;!-- rnb-source-end --&gt;
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiIEdyb3VwX2N1c3RvbSAgICBTZXNzaW9uX2N1c3RvbSAgICAgZXN0aW1hdGUgICBTRSBkZiB0LnJhdGlvIHAudmFsdWVcbiBUUyAtIENvbnRyb2wgICAgUHJlLXByYWN0aWNlIC0gQW55ICAgICA0MC42IDE3LjkgODcgICAyLjI3MiAgMC4wMjU2XG4gVFMgLSBTVH5Db250cm9sIFByZS1wcmFjdGljZSAtIEFueSAgICAgMzkuMCAxNS41IDg3ICAgMi41MjMgIDAuMDEzNVxuIFNUIC0gQ29udHJvbCAgICBQcmUtcHJhY3RpY2UgLSBBbnkgICAgIDM3LjQgMTcuOSA4NyAgIDIuMDk4ICAwLjAzODhcbiJ9 --&gt;
+
+```
+ Group_custom    Session_custom     estimate   SE df t.ratio p.value
  TS - Control    Pre-practice - Any     40.6 17.9 87   2.272  0.0256
  TS - ST~Control Pre-practice - Any     39.0 15.5 87   2.523  0.0135
- ST - Control    Pre-practice - Any     37.4 17.9 87   2.098  0.0388</code></pre>
-<!-- rnb-output-end -->
-<!-- rnb-chunk-end -->
-<!-- rnb-text-begin -->
-<!-- rnb-text-end -->
-<!-- rnb-chunk-begin -->
-<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZV3hzWDJaNElEd3RJR3hwYzNRb1luUjNibDl2ZFhRc0lIZDBhRzVmYjNWMExDQnBiblJmYjNWMEtWeHVYRzV3YUY5elkya2dQQzBnVUhONVVqbzZjSE41WTJrb1hHNGdJRzF2WkdWc0lEMGdZVzkyWDI5MWRDeGNiaUFnWTI5dWRISmhjM1JmZEdGaWJHVnpJRDBnWVd4c1gyWjRMRnh1SUNCdFpYUm9iMlFnUFNCY0luQm9YQ0pjYmlsY2JuQm9YM05qYVZ4dVlHQmdJbjA9IC0tPlxuXG5gYGByXG5hbGxfZnggPC0gbGlzdChidHduX291dCwgd3Robl9vdXQsIGludF9vdXQpXG5cbnBoX3NjaSA8LSBQc3lSOjpwc3ljaShcbiAgbW9kZWwgPSBhb3Zfb3V0LFxuICBjb250cmFzdF90YWJsZXMgPSBhbGxfZngsXG4gIG1ldGhvZCA9IFwicGhcIlxuKVxucGhfc2NpXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 -->
+ ST - Control    Pre-practice - Any     37.4 17.9 87   2.098  0.0388
+```
+
+
+
+&lt;!-- rnb-output-end --&gt;
+
+&lt;!-- rnb-chunk-end --&gt;
+
+
+&lt;!-- rnb-text-begin --&gt;
+
+
+
+&lt;!-- rnb-text-end --&gt;
+
+
+&lt;!-- rnb-chunk-begin --&gt;
+
+
+&lt;!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZV3hzWDJaNElEd3RJR3hwYzNRb1luUjNibDl2ZFhRc0lIZDBhRzVmYjNWMExDQnBiblJmYjNWMEtWeHVYRzV3YUY5elkya2dQQzBnVUhONVVqbzZjSE41WTJrb1hHNGdJRzF2WkdWc0lEMGdZVzkyWDI5MWRDeGNiaUFnWTI5dWRISmhjM1JmZEdGaWJHVnpJRDBnWVd4c1gyWjRMRnh1SUNCdFpYUm9iMlFnUFNCY0luQm9YQ0pjYmlsY2JuQm9YM05qYVZ4dVlHQmdJbjA9IC0tPlxuXG5gYGByXG5hbGxfZnggPC0gbGlzdChidHduX291dCwgd3Robl9vdXQsIGludF9vdXQpXG5cbnBoX3NjaSA8LSBQc3lSOjpwc3ljaShcbiAgbW9kZWwgPSBhb3Zfb3V0LFxuICBjb250cmFzdF90YWJsZXMgPSBhbGxfZngsXG4gIG1ldGhvZCA9IFxccGhcXFxuKVxucGhfc2NpXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 --&gt;
+</code></pre>
 <!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYWxsX2Z4IDwtIGxpc3QoYnR3bl9vdXQsIHd0aG5fb3V0LCBpbnRfb3V0KVxuXG5waF9zY2kgPC0gUHN5Ujo6cHN5Y2koXG4gIG1vZGVsID0gYW92X291dCxcbiAgY29udHJhc3RfdGFibGVzID0gYWxsX2Z4LFxuICBtZXRob2QgPSBcInBoXCJcbilcbnBoX3NjaVxuYGBgIn0= -->
 <pre class="r"><code>all_fx &lt;- list(btwn_out, wthn_out, int_out)
 
 ph_sci &lt;- PsyR::psyci(
   model = aov_out,
   contrast_tables = all_fx,
-  method = &quot;ph&quot;
+  method = \ph\
 )
 ph_sci</code></pre>
+<!-- rnb-source-end -->
+<p>````</p>
+<!-- rnb-output-end -->
+<!-- rnb-output-begin eyJkYXRhIjoiXG48IS0tIHJuYi1zb3VyY2UtYmVnaW4gZXlKa1lYUmhJam9pWUdCZ2NseHVZR0JnY2x4dVlXeHNYMlo0SUR3dElHeHBjM1FvWW5SM2JsOXZkWFFzSUhkMGFHNWZiM1YwTENCcGJuUmZiM1YwS1Z4dVhHNXdhRjl6WTJrZ1BDMGdVSE41VWpvNmNITjVZMmtvWEc0Z0lHMXZaR1ZzSUQwZ1lXOTJYMjkxZEN4Y2JpQWdZMjl1ZEhKaGMzUmZkR0ZpYkdWeklEMGdZV3hzWDJaNExGeHVJQ0J0WlhSb2IyUWdQU0JjWEhCb1hGeGNiaWxjYm5Cb1gzTmphVnh1WUdCZ1hHNWdZR0FpZlE9PSAtLT5cblxuYGBgclxuYGBgclxuYWxsX2Z4IDwtIGxpc3QoYnR3bl9vdXQsIHd0aG5fb3V0LCBpbnRfb3V0KVxuXG5waF9zY2kgPC0gUHN5Ujo6cHN5Y2koXG4gIG1vZGVsID0gYW92X291dCxcbiAgY29udHJhc3RfdGFibGVzID0gYWxsX2Z4LFxuICBtZXRob2QgPSBcXHBoXFxcbilcbnBoX3NjaVxuYGBgXG5gYGBcblxuPCEtLSBybmItc291cmNlLWVuZCAtLT5cbiJ9 -->
+<!-- rnb-source-begin eyJkYXRhIjoiYGBgclxuYGBgclxuYWxsX2Z4IDwtIGxpc3QoYnR3bl9vdXQsIHd0aG5fb3V0LCBpbnRfb3V0KVxuXG5waF9zY2kgPC0gUHN5Ujo6cHN5Y2koXG4gIG1vZGVsID0gYW92X291dCxcbiAgY29udHJhc3RfdGFibGVzID0gYWxsX2Z4LFxuICBtZXRob2QgPSBcXHBoXFxcbilcbnBoX3NjaVxuYGBgXG5gYGAifQ== -->
+<pre class="r"><code>```r
+all_fx &lt;- list(btwn_out, wthn_out, int_out)
+
+ph_sci &lt;- PsyR::psyci(
+  model = aov_out,
+  contrast_tables = all_fx,
+  method = \ph\
+)
+ph_sci</code></pre>
+<p>```</p>
 <!-- rnb-source-end -->
 <!-- rnb-output-end -->
 <!-- rnb-chunk-end -->
 </div>
 </div>
 
-<div id="rmd-source-code">LS0tDQp0aXRsZTogInBoX2FuYWx5c2lzIg0Kb3V0cHV0Og0KICBodG1sX25vdGVib29rOg0KICAgIHRvYzogdHJ1ZQ0KICAgIHRvY19mbG9hdDogdHJ1ZQ0KICAgIHRoZW1lOiBmbGF0bHkNCiAgICBjb2RlX2ZvbGRpbmc6IHNob3cNCi0tLQ0KDQojIyBIZWFkaW5nDQoNCiMjIyBTdWJoZWFkaW5nDQoNClRleHQNCg0KYGBge3IgcGFja2FnZXMsIG1lc3NhZ2UgPSBGQUxTRSwgd2FybmluZyA9IEZBTFNFfQ0KbGlicmFyeShhZmV4KQ0KbGlicmFyeShlbW1lYW5zKQ0KbGlicmFyeShQc3lSKQ0KbGlicmFyeSh0aWR5dmVyc2UpDQpgYGANCmBgYHtyLCBmbGV4dGFibGVfc2V0dGluZ3MsIGVjaG8gPSBGQUxTRX0NCmZsZXh0YWJsZTo6c2V0X2ZsZXh0YWJsZV9kZWZhdWx0cygNCiAgdGhlbWVfZnVuID0gInRoZW1lX2FwYSIsDQogIHRhYmxlX2FsaWduID0gImNlbnRlciIsDQogIGRpZ2l0cyA9IDQNCikNCmBgYA0KDQpgYGB7ciBsb2FkX2RhdCwgbWVzc2FnZSA9IEZBTFNFfQ0KY29zdHMgPC0gcmVhZF9jc3YoDQogICIuLi9kYXQvY29zdHMuY3N2IiwNCiAgbmEgPSBjKCIiLCAiTkEiKQ0KKQ0KYGBgDQoNCmBgYHtyIHRpZHlfZGF0LCBtZXNzYWdlID0gRkFMU0V9DQpjb3N0cyA8LSBjb3N0cyB8Pg0KICBtdXRhdGUoDQogICAgR3JvdXAgPSBmYWN0b3IoDQogICAgICBHcm91cCwNCiAgICAgIGxldmVscyA9IGMoIkFjdGl2ZSBjb250cm9sIiwgIlNpbWlsYXItdGFzayIsICJUYXNrLXNwZWNpZmljIikNCiAgICApLA0KICAgIFNlc3Npb24gPSBmYWN0b3IoDQogICAgICBTZXNzaW9uLA0KICAgICAgbGV2ZWxzID0gYygiUHJlIiwgIlBvc3QiLCAiRm9sbG93LXVwIikNCiAgICApLA0KICApDQpgYGANCg0KYGBge3IsIGFvdl9vdXQsIG1lc3NhZ2UgPSBGQUxTRX0NCiMgVXNlIHRoZSBtdWx0aXZhcmlhdGUgcmVwcmVzZW50YXRpb24gZm9yIGVtbWVhbnMgZm9sbG93LXVwIGNvbnRyYXN0cy4NCmFmZXg6OmFmZXhfb3B0aW9ucyhlbW1lYW5zX21vZGVsID0gIm11bHRpdmFyaWF0ZSIpDQoNCiMgRml0IHRoZSBjb21wbGV0ZSBHcm91cCBieSBTZXNzaW9uIG1peGVkLWRlc2lnbiBBTk9WQS4NCmFvdl9vdXQgPC0gYWZleDo6YW92X2V6KA0KICBpZCA9ICJpZCIsDQogIGR2ID0gImNvc3QiLA0KICBkYXRhID0gY29zdHMsDQogIGJldHdlZW4gPSAiR3JvdXAiLA0KICB3aXRoaW4gPSAiU2Vzc2lvbiIsDQogIGFub3ZhX3RhYmxlID0gbGlzdChjb3JyZWN0aW9uID0gIm5vbmUiLCBlcyA9ICJub25lIikNCikNCmFvdl9vdXQNCmBgYA0KDQpgYGB7ciByb3dfbWVhbnN9DQojIEdldCByb3cgbWVhbnMNCmVtbXNfYnR3biA8LSBlbW1lYW5zOjplbW1lYW5zKA0KICBvYmplY3QgPSBhb3Zfb3V0LA0KICBzcGVjcyA9ICJHcm91cCINCikNCmVtbXNfYnR3bg0KYGBgDQoNCg0KYGBge3IgY29sX21lYW5zfQ0KIyBHZXQgY29sIG1lYW5zDQplbW1zX3d0aG4gPC0gZW1tZWFuczo6ZW1tZWFucygNCiAgb2JqZWN0ID0gYW92X291dCwNCiAgc3BlY3MgPSAiU2Vzc2lvbiINCikNCmVtbXNfd3Robg0KYGBgDQoNCg0KYGBge3IgY2VsbF9tZWFuc30NCiMgRXN0aW1hdGUgdGhlIG5pbmUgR3JvdXAgYnkgU2Vzc2lvbiBjZWxsIG1lYW5zIGFuZCByZXRhaW4NCiMgdGhlaXIgZml0dGVkIGNvdmFyaWFuY2UgbWF0cml4Lg0KY2VsbF9tZWFucyA8LSBlbW1lYW5zOjplbW1lYW5zKA0KICBvYmplY3QgPSBhb3Zfb3V0LA0KICBzcGVjcyA9IGMoIkdyb3VwIiwgIlNlc3Npb24iKQ0KKQ0KY2VsbF9tZWFucw0KYGBgDQoNCmBgYHtyIGNvbnRzfQ0KIyBHcm91cCBjb250cmFzdHMsIGVudGVyZWQgaW4gbWVhbi1kaWZmZXJlbmNlIHNjYWxpbmcuDQpidHduX2NvbnRzIDwtIGxpc3QoDQogICJUUyAtIENvbnRyb2wiID0gYygtMSwgMCwgMSksDQogICJUUyAtIFNUfkNvbnRyb2wiID0gYygtLjUsIC0uNSwgMSksDQogICJTVCAtIENvbnRyb2wiID0gYygwLCAtMSwgMSkNCikNCg0KIyBTZXNzaW9uIGNvbnRyYXN0cywgYWxzbyBpbiBtZWFuLWRpZmZlcmVuY2Ugc2NhbGluZy4NCnd0aG5fY29udHMgPC0gbGlzdCgNCiAgIlByZS1wcmFjdGljZSAtIEFueSIgPSBjKDEsIC0uNSwgLS41KQ0KKQ0KYGBgDQoNCmBgYHtyIGJ0d25fb3V0fQ0KYnR3bl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoDQogIG9iamVjdCA9IGVtbXNfYnR3biwNCiAgbWV0aG9kID0gYnR3bl9jb250cw0KKQ0KYnR3bl9vdXQNCmBgYA0KDQoNCmBgYHtyIHd0aG5fb3V0fQ0Kd3Robl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoDQogIG9iamVjdCA9IGVtbXNfd3RobiwNCiAgbWV0aG9kID0gd3Robl9jb250cw0KKQ0Kd3Robl9vdXQNCmBgYA0KDQoNCmBgYHtyIGludF9vdXR9DQppbnRfb3V0IDwtIGVtbWVhbnM6OmNvbnRyYXN0KA0KICBvYmplY3QgPSBjZWxsX21lYW5zLA0KICBpbnRlcmFjdGlvbiA9IGxpc3QoYnR3bl9jb250cywgd3Robl9jb250cykNCikNCmludF9vdXQNCmBgYA0KDQpgYGB7ciBzY2lzfQ0KYWxsX2Z4IDwtIGxpc3QoYnR3bl9vdXQsIHd0aG5fb3V0LCBpbnRfb3V0KQ0KDQpwaF9zY2kgPC0gUHN5Ujo6cHN5Y2koDQogIG1vZGVsID0gYW92X291dCwNCiAgY29udHJhc3RfdGFibGVzID0gYWxsX2Z4LA0KICBtZXRob2QgPSAicGgiDQopDQpwaF9zY2kNCmBgYA0K</div>
+<div id="rmd-source-code">LS0tDQp0aXRsZTogInBoX2FuYWx5c2lzIg0Kb3V0cHV0Og0KICBodG1sX25vdGVib29rOg0KICAgIHRvYzogdHJ1ZQ0KICAgIHRvY19mbG9hdDogdHJ1ZQ0KICAgIHRoZW1lOiBmbGF0bHkNCiAgICBjb2RlX2ZvbGRpbmc6IHNob3cNCi0tLQ0KDQojIyBIZWFkaW5nDQoNCiMjIyBTdWJoZWFkaW5nDQoNClRleHQNCg0KW0hvbWVdKFJFQURNRS5tZCkNCg0KW1BsYW5uZWQgQW5hbHlzaXNdKHBsYW5uZWRfYW5hbHlzaXMubmIuaHRtbCkNCg0KYGBge3IgcGFja2FnZXMsIG1lc3NhZ2UgPSBGQUxTRSwgd2FybmluZyA9IEZBTFNFfQ0KbGlicmFyeShhZmV4KQ0KbGlicmFyeShlbW1lYW5zKQ0KbGlicmFyeShQc3lSKQ0KbGlicmFyeSh0aWR5dmVyc2UpDQpgYGANCmBgYHtyLCBmbGV4dGFibGVfc2V0dGluZ3MsIGVjaG8gPSBGQUxTRX0NCmZsZXh0YWJsZTo6c2V0X2ZsZXh0YWJsZV9kZWZhdWx0cygNCiAgdGhlbWVfZnVuID0gInRoZW1lX2FwYSIsDQogIHRhYmxlX2FsaWduID0gImNlbnRlciIsDQogIGRpZ2l0cyA9IDQNCikNCmBgYA0KDQpgYGB7ciBsb2FkX2RhdCwgbWVzc2FnZSA9IEZBTFNFfQ0KY29zdHMgPC0gcmVhZF9jc3YoDQogICIuLi9kYXQvY29zdHMuY3N2IiwNCiAgbmEgPSBjKCIiLCAiTkEiKQ0KKQ0KYGBgDQoNCmBgYHtyIHRpZHlfZGF0LCBtZXNzYWdlID0gRkFMU0V9DQpjb3N0cyA8LSBjb3N0cyB8Pg0KICBtdXRhdGUoDQogICAgR3JvdXAgPSBmYWN0b3IoDQogICAgICBHcm91cCwNCiAgICAgIGxldmVscyA9IGMoIkFjdGl2ZSBjb250cm9sIiwgIlNpbWlsYXItdGFzayIsICJUYXNrLXNwZWNpZmljIikNCiAgICApLA0KICAgIFNlc3Npb24gPSBmYWN0b3IoDQogICAgICBTZXNzaW9uLA0KICAgICAgbGV2ZWxzID0gYygiUHJlIiwgIlBvc3QiLCAiRm9sbG93LXVwIikNCiAgICApLA0KICApDQpgYGANCg0KYGBge3IsIGFvdl9vdXQsIG1lc3NhZ2UgPSBGQUxTRX0NCiMgVXNlIHRoZSBtdWx0aXZhcmlhdGUgcmVwcmVzZW50YXRpb24gZm9yIGVtbWVhbnMgZm9sbG93LXVwIGNvbnRyYXN0cy4NCmFmZXg6OmFmZXhfb3B0aW9ucyhlbW1lYW5zX21vZGVsID0gIm11bHRpdmFyaWF0ZSIpDQoNCiMgRml0IHRoZSBjb21wbGV0ZSBHcm91cCBieSBTZXNzaW9uIG1peGVkLWRlc2lnbiBBTk9WQS4NCmFvdl9vdXQgPC0gYWZleDo6YW92X2V6KA0KICBpZCA9ICJpZCIsDQogIGR2ID0gImNvc3QiLA0KICBkYXRhID0gY29zdHMsDQogIGJldHdlZW4gPSAiR3JvdXAiLA0KICB3aXRoaW4gPSAiU2Vzc2lvbiIsDQogIGFub3ZhX3RhYmxlID0gbGlzdChjb3JyZWN0aW9uID0gIm5vbmUiLCBlcyA9ICJub25lIikNCikNCmFvdl9vdXQNCmBgYA0KDQpgYGB7ciByb3dfbWVhbnN9DQojIEdldCByb3cgbWVhbnMNCmVtbXNfYnR3biA8LSBlbW1lYW5zOjplbW1lYW5zKA0KICBvYmplY3QgPSBhb3Zfb3V0LA0KICBzcGVjcyA9ICJHcm91cCINCikNCmVtbXNfYnR3bg0KYGBgDQoNCg0KYGBge3IgY29sX21lYW5zfQ0KIyBHZXQgY29sIG1lYW5zDQplbW1zX3d0aG4gPC0gZW1tZWFuczo6ZW1tZWFucygNCiAgb2JqZWN0ID0gYW92X291dCwNCiAgc3BlY3MgPSAiU2Vzc2lvbiINCikNCmVtbXNfd3Robg0KYGBgDQoNCg0KYGBge3IgY2VsbF9tZWFuc30NCiMgRXN0aW1hdGUgdGhlIG5pbmUgR3JvdXAgYnkgU2Vzc2lvbiBjZWxsIG1lYW5zIGFuZCByZXRhaW4NCiMgdGhlaXIgZml0dGVkIGNvdmFyaWFuY2UgbWF0cml4Lg0KY2VsbF9tZWFucyA8LSBlbW1lYW5zOjplbW1lYW5zKA0KICBvYmplY3QgPSBhb3Zfb3V0LA0KICBzcGVjcyA9IGMoIkdyb3VwIiwgIlNlc3Npb24iKQ0KKQ0KY2VsbF9tZWFucw0KYGBgDQoNCmBgYHtyIGNvbnRzfQ0KIyBHcm91cCBjb250cmFzdHMsIGVudGVyZWQgaW4gbWVhbi1kaWZmZXJlbmNlIHNjYWxpbmcuDQpidHduX2NvbnRzIDwtIGxpc3QoDQogICJUUyAtIENvbnRyb2wiID0gYygtMSwgMCwgMSksDQogICJUUyAtIFNUfkNvbnRyb2wiID0gYygtLjUsIC0uNSwgMSksDQogICJTVCAtIENvbnRyb2wiID0gYygwLCAtMSwgMSkNCikNCg0KIyBTZXNzaW9uIGNvbnRyYXN0cywgYWxzbyBpbiBtZWFuLWRpZmZlcmVuY2Ugc2NhbGluZy4NCnd0aG5fY29udHMgPC0gbGlzdCgNCiAgIlByZS1wcmFjdGljZSAtIEFueSIgPSBjKDEsIC0uNSwgLS41KQ0KKQ0KYGBgDQoNCmBgYHtyIGJ0d25fb3V0fQ0KYnR3bl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoDQogIG9iamVjdCA9IGVtbXNfYnR3biwNCiAgbWV0aG9kID0gYnR3bl9jb250cw0KKQ0KYnR3bl9vdXQNCmBgYA0KDQoNCmBgYHtyIHd0aG5fb3V0fQ0Kd3Robl9vdXQgPC0gZW1tZWFuczo6Y29udHJhc3QoDQogIG9iamVjdCA9IGVtbXNfd3RobiwNCiAgbWV0aG9kID0gd3Robl9jb250cw0KKQ0Kd3Robl9vdXQNCmBgYA0KDQoNCmBgYHtyIGludF9vdXR9DQppbnRfb3V0IDwtIGVtbWVhbnM6OmNvbnRyYXN0KA0KICBvYmplY3QgPSBjZWxsX21lYW5zLA0KICBpbnRlcmFjdGlvbiA9IGxpc3QoYnR3bl9jb250cywgd3Robl9jb250cykNCikNCmludF9vdXQNCmBgYA0KDQpgYGB7ciBzY2lzfQ0KYWxsX2Z4IDwtIGxpc3QoYnR3bl9vdXQsIHd0aG5fb3V0LCBpbnRfb3V0KQ0KDQpwaF9zY2kgPC0gUHN5Ujo6cHN5Y2koDQogIG1vZGVsID0gYW92X291dCwNCiAgY29udHJhc3RfdGFibGVzID0gYWxsX2Z4LA0KICBtZXRob2QgPSAicGgiDQopDQpwaF9zY2kNCmBgYA0K</div>
 
 
 </div>

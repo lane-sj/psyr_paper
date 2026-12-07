@@ -14,6 +14,10 @@ output:
 
 Text
 
+[Home](README.md)
+
+[Planned Analysis](planned_analysis.nb.html)
+
 ```{r packages, message = FALSE, warning = FALSE}
 library(afex)
 library(emmeans)
