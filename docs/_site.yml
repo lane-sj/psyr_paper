@@ -7,14 +7,6 @@ navbar:
     - text: "Home"
       href: index.html
     - text: "About"
-      href: about.html
-    - text: "Projects"
-      menu:
-        - text: "Project 1"
-          href: project1.html
-        - text: "---------"
-        - text: "External Link"
-          href: https://example.com
   right:
     - icon: "../logo.png"
       href: https://github.com/lane-sj
