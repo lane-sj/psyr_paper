@@ -138,6 +138,5 @@ ph_sci <- PsyR::psyci(
   contrast_tables = all_fx,
   method = "ph"
 )
-
 ph_sci
 ```
